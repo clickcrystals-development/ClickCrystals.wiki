@@ -2,10 +2,11 @@
 
 
 
+
+
 ### Is this safe?
 
 The downloads on [GitHub](https://github.com/itzispyder/clickcrystals) and [Modrinth](https://modrinth.com/mod/clickcrystals) are completely safe to download! Be sure to not get ClickCrystals from any other site other than the ones listed here, there are a lot of fake copies of ClickCrystals out there, stay safe!
-
 
 
 ### I've heard that ClickCrystals was a rat?
@@ -32,6 +33,10 @@ Once a jar is decompiled, there should only be packages of dependencies mentione
 - https://www.youtube.com/watch?v=GGm2HInk9DE
 - *Please report any false advertisements of ClickCrystals to me or obvWolf. Other discord communities with the name of ClickCrystal or ClickCrystals are also fake.*
 
+## ClickCrystals Configuration and Management
+
+
+
 
 
 ### Opening Menu
@@ -48,7 +53,6 @@ set to `APOSTROPHE`. If that keybinding is ever inaccessible to you, you can alw
 screen.</p>
 
 <p>If you are still confused about how to open the custom GUI, then executing `,keybinds` could help! This would open up the custom keybinds GUI and allows you to change the custom binds there.</p>
-
 
 
 ### Configuration and Settings
