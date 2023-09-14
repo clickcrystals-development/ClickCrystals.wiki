@@ -47,6 +47,8 @@ Due to excessive screen-sharing in servers, the ClickCrystals community has come
 <p>1.19.x still uses Vanilla Minecraft Keybinds to open ClickCrystals modules screen.
 To access the keybindings for this version, open up Minecraft's Game Menu, navigate to Options, then Keybindings, and scroll down to the ClickCrystals section and change the keybindings there.</p>
 
+<img src="https://cdn.modrinth.com/data/YDYPZdGj/images/16378e0cab5c764b8ae992eaf5f58402516fb64b.png" style="width: 100px; border-radius: 30px; box-shadow: aqua 0 3 3;"/>
+
 **Keybindings `1.20.x`**
 <p>1.20.x on the other hand, uses a custom keybinding system that is not accessible with Vanilla Minecraft GUI. The default keybinding has also been
 set to `APOSTROPHE`. If that keybinding is ever inaccessible to you, you can always execute command `,keybinds` to open up the custom keybindings 
