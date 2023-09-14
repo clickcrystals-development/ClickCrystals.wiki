@@ -65,5 +65,42 @@ public class Foo extends Module {
 
  }
 }
+```
 
-If your new module is going to be firing events, it is important to implement the `io.github.itzispyder.clickcrystals.events.Listener` interface After implementing the Listener interface, you would want to include a way to register this interface.
+If your new module is going to be firing events, it is important to implement the `io.github.itzispyder.clickcrystals.events.Listener` interface After implementing the Listener interface, you would want to include a way to register this interface. In this case, we'll register the listener on enable and unregister on disable. The field `system` comes from the interface `io.github.itzispyder.clickcrystals.Global` that the Module class implements. 
+
+<p></p>
+
+Any events will be fired with a method annotated by `@io.github.itzispyder.clickcrystals.EventHandler`. This is important, as the event bus wont pass on any methods without this annotation!
+
+```java
+public class Foo extends Module {
+
+ @Override
+ public void onEnable() {
+  system.addListener(this);
+ }
+
+ @Override
+ public void onDisable() {
+  system.removeListener(this);
+ }
+
+ @EventHandler // event annotation
+ private void foo(/*Target Event*/) {
+  // do something
+ }
+}
+```
+
+While creating your module, there are a few helper util classes that you may want to know about. The utils can be found under the package `io.github.itzispyder.clickcrystals.util` These include:
+- `HotbarUtils` which swaps to items in hotbar, or getting in-hand items.
+- `InvUtils` or inventory utils, sends inventory packets like swapping to offhand or clicking on items, or even dropping items.
+- `PlayerUtils` which include helper methods for the MinecraftClient's player
+- `BlockUtils` for managing or checking blocks and interactions
+- `InteractionUtils` for similating or managing in-game interactions
+- etc.
+
+
+### Firing and Passing Events
+
