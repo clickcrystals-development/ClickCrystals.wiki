@@ -149,3 +149,16 @@ public class TestListener implements Listener {
  }
 }
 ```
+
+Firing the event is fairly simple. Call the pass method from system event bus with an instance of `io.github.itzispyder.clickcrystals.events.Event`.
+
+```java
+ClickCrystalsSystem.getInstance().eventbus.pass(/*Some event*/);
+ClickCrystalsSystem.getInstance().eventbus.pass(new ClientTickEvent());
+```
+
+Events can be fired with a `CallbackInfo` from Mixins! This will automatically cancel the callback info if the event is canceled.
+
+```java
+ClickCrystalsSystem.getInstance().eventbus.passWithCallbackInfo(CallbackInfo#, /*Some event*/);
+```
