@@ -104,3 +104,48 @@ While creating your module, there are a few helper util classes that you may wan
 
 ### Firing and Passing Events
 
+
+All event listeners need to implement the `io.github.itzispyder.clickcrystals.events.Listener` interface in order be able to be registered. It is important to also implement the `io.github.itzispyder.clickcrystals.Global` if you want to register the event in the same class. If not, the `system` field would not be accessible and you'd have to call `ClickCrystalsSystem.getInstance()`. Once you have a way to register the event, *make sure that method gets called!*
+
+<p></p>
+
+All events passed would have methods it can call. These methods would take in the type of event as a target parameter, and are always annotated with the annotation `io.github.itzispyder.clickcrystals.events.EventHandler`.
+
+```java
+public class TestListener implements Listener, Global {
+
+ public static void init() { // call this somewhere!
+  system.addListener(new TestListener());
+ }
+
+ @EventHandler
+ private void foo(ClientTickStartEvent e) {
+  // before the start of every tick
+ }
+
+ @EventHandler
+ private void foo(ClientTickEndEvent e) {
+  // after every tick
+ }
+
+ @EventHandler
+ private void foo(/*Some event*/) {
+  // do something
+ }
+}
+```
+
+```java
+// without Global interface
+public class TestListener implements Listener {
+
+ public static void init() { // call this somewhere!
+  ClickCrystalsSystem.getInstance().eventbus.subscribe(new TestListener());
+ }
+
+ @EventHandler
+ private void foo(/*Some event*/) {
+  // do something
+ }
+}
+```
