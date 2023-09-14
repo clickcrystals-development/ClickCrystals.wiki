@@ -5,12 +5,12 @@
 ### Getting Resources
 
 
-Hate how the in-game GUI looks? Did you know that you can actually change the textures with a resource pack? 
-To start off, all ClickCrystals assets can be found [here.](https://github.com/ItziSpyder/ClickCrystals/tree/main/src/main/resources)
+Hate how the in-game GUI looks? Did you know that you can change the textures with a resource pack? 
+To start, all ClickCrystals assets can be found [here.](https://github.com/ItziSpyder/ClickCrystals/tree/main/src/main/resources)
 
 <p>The link above will take you to all the default textures on ClickCrystal's Github. In the repository, you can find all the texture assets that ClickCrystals uses, feel free to download them and edit them!</p>
 
-Do you want some examples of how other resource packs for ClickCrystals? Visit [ClickCrystalsPlus Pack](https://modrinth.com/resourcepack/clickcrysatalplus-pack) on [Modrinth](https://modrinth.com/)
+Do you want some examples of other resource packs for ClickCrystals? Visit [ClickCrystalsPlus Pack](https://modrinth.com/resourcepack/clickcrysatalplus-pack) on [Modrinth](https://modrinth.com/)
 
 
 ### Creating the Pack
@@ -29,9 +29,9 @@ Just like how you would create a normal texture pack, follow the steps below:
 ### Forking and Cloning Repository
 
 
-Hating the lack of features, or wanting new modules? Guess what? You can fork this repository and make your own versions of ClickCrystals! `(DISCLAIMER: DO NOT MARKET AS OWN WITHOUT GIVING US CREDIT!)`
+Hating the lack of features, or wanting new modules? Guess what? You can fork this repository and make your versions of ClickCrystals! `(DISCLAIMER: DO NOT MARKET AS OWN WITHOUT GIVING US CREDIT!)`
 
-To set up your environment for making your own version of ClickCrystals:
+To set up your environment for making your version of ClickCrystals:
 1. Clone this repository or Github. (It does not matter if you make it public or private.)
 2. Make sure you have your IDE ready
 3. You would also want to make sure Git Desktop is downloaded to your computer
@@ -42,11 +42,14 @@ To set up your environment for making your own version of ClickCrystals:
 ### Creating New Modules
 
 
-Modules can be created by creating a Java class under the `modules.modules` package. It is best to note that creating a Module Java file directly under the `modules` can result in a structure looking rather unorganized. Your new Java class should extend the `io.github.itzispyder.clickcrystals.modules.Module` class.
+Modules can be created by creating a Java class under the `modules.modules` package. It is best to note that creating a Module Java file directly under the `modules` can result in a structure looking rather unorganized. Your new Java class should extend the `io.github.itzispyder.clickcrystals.modules.Module` class, and inherit its constructor.
 
 ```java
 public class Foo extends Module {
-
+ 
+ public Foo() {
+  super("foo-module", Categories.MISC, "A custom module that I've made!");
+ }
 }
 ```
 
@@ -54,6 +57,10 @@ It is also important to implement the abstract methods from the Module class you
 
 ```java
 public class Foo extends Module {
+
+ public Foo() {
+  super("foo-module", Categories.MISC, "A custom module that I've made!");
+ }
 
  @Override
  public void onEnable() {
@@ -71,10 +78,14 @@ If your new module is going to be firing events, it is important to implement th
 
 <p></p>
 
-Any events will be fired with a method annotated by `@io.github.itzispyder.clickcrystals.EventHandler`. This is important, as the event bus wont pass on any methods without this annotation!
+Any events will be fired with a method annotated by `@io.github.itzispyder.clickcrystals.EventHandler`. This is important, as the event bus won't pass on any methods without this annotation!
 
 ```java
-public class Foo extends Module {
+public class Foo extends Module implements Listener {
+
+ public Foo() {
+  super("foo-module", Categories.MISC, "A custom module that I've made!");
+ }
 
  @Override
  public void onEnable() {
@@ -94,12 +105,19 @@ public class Foo extends Module {
 ```
 
 While creating your module, there are a few helper util classes that you may want to know about. The utils can be found under the package `io.github.itzispyder.clickcrystals.util` These include:
-- `HotbarUtils` which swaps to items in hotbar, or getting in-hand items.
+- `HotbarUtils` which swaps to items in the hotbar, or getting in-hand items.
 - `InvUtils` or inventory utils, sends inventory packets like swapping to offhand or clicking on items, or even dropping items.
 - `PlayerUtils` which include helper methods for the MinecraftClient's player
 - `BlockUtils` for managing or checking blocks and interactions
-- `InteractionUtils` for similating or managing in-game interactions
+- `InteractionUtils` for simulating or managing in-game interactions
+- `ChatUtils` for sending chat messages.
 - etc.
+
+Keep in mind that all modules are registered in the main class `io.github.itzispyder.clickcrystals.ClickCrystals` in the `initModules()` method.
+
+```java
+system.addModule(new Foo());
+```
 
 
 ### Firing and Passing Events
@@ -112,10 +130,10 @@ All event listeners need to implement the `io.github.itzispyder.clickcrystals.ev
 All events passed would have methods it can call. These methods would take in the type of event as a target parameter, and are always annotated with the annotation `io.github.itzispyder.clickcrystals.events.EventHandler`.
 
 ```java
-public class TestListener implements Listener, Global {
+public class Foo implements Listener, Global {
 
  public static void init() { // call this somewhere!
-  system.addListener(new TestListener());
+  system.addListener(new Foo());
  }
 
  @EventHandler
@@ -137,10 +155,10 @@ public class TestListener implements Listener, Global {
 
 ```java
 // without Global interface
-public class TestListener implements Listener {
+public class Foo implements Listener {
 
  public static void init() { // call this somewhere!
-  ClickCrystalsSystem.getInstance().eventbus.subscribe(new TestListener());
+  ClickCrystalsSystem.getInstance().eventbus.subscribe(new Foo());
  }
 
  @EventHandler
@@ -150,7 +168,7 @@ public class TestListener implements Listener {
 }
 ```
 
-Firing the event is fairly simple. Call the pass method from system event bus with an instance of `io.github.itzispyder.clickcrystals.events.Event`.
+Firing the event is fairly simple. Call the pass method from the system event bus with an instance of `io.github.itzispyder.clickcrystals.events.Event`.
 
 ```java
 ClickCrystalsSystem.getInstance().eventbus.pass(/*Some event*/);
@@ -162,3 +180,75 @@ Events can be fired with a `CallbackInfo` from Mixins! This will automatically c
 ```java
 ClickCrystalsSystem.getInstance().eventbus.passWithCallbackInfo(CallbackInfo#, /*Some event*/);
 ```
+
+
+### Creating Your Own Event
+
+
+Custom events can also be created as well. Each specific event should always extend the `io.github.itzispyder.clickcrystals.events.Event` class. If an event is going to be made cancellable, it is important to implement the `io.github.itzispyder.clickcrystals.events.Cancellable` interface. The Cancellable interface comes with two implementation methods, `setCancelled(boolean cancelled)` and `isCancelled()`.
+
+```java
+public class Foo extends Event implements Cancellable {
+ 
+ private boolean cancelled;
+
+ public Foo() {
+  this.cancelled = false;
+ }
+
+ @Override
+ public boolean isCancelled() {
+  return cancelled;
+ }
+
+ @Override
+ public void setCancelled(boolean cancelled) {
+  this.cancelled = cancelled;
+ }
+}
+```
+
+
+### Creating Custom Commands
+
+
+Our custom commands are made using `Brigadier`, a powerful and fast command managing system by my Mojang. Our Command class is located in the package `io.github.itzispyder.clickcrystals.commands` package, and any custom commands should be created in its subpackage `io.github.itzispyder.clickcrystals.commands.commands`. Any commands should extends the `io.github.itzispyder.clickcrystals.commands.Command` class, and inherit its constructor. 
+
+```java
+public class Foo extends Command {
+
+ public Foo() {
+  super("custom-command", "/custom-command", "I've made my first custom command is ClickCrystals!", "custom-command-alias");
+ }
+}
+```
+
+There is also one abstract method to implement from the Command class. In this method, you get to create your own command execution.
+
+```java
+public class Foo extends Command {
+
+ public Foo() {
+  super("custom-command", "/custom-command", "I've made my first custom command is ClickCrystals!", "custom-command-alias");
+ }
+
+ @Override
+ public void build(LiteralArguemntBuilder builder) {
+  builder.then(literal("test-arg-1").executes(context -> {
+   info("test argument 1");
+   return SINGLE_SUCCESS;
+  }));
+ }
+}
+```
+
+Keep in mind that all modules are registered in the main class `io.github.itzispyder.clickcrystals.ClickCrystals` in the `init()` method.
+
+```java
+system.addCommand(new Foo());
+```
+
+
+### Created Custom Huds
+
+
