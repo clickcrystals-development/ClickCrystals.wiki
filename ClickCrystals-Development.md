@@ -25,3 +25,7 @@ Just like how you would create a normal texture pack, follow the steps below:
 6. Start editing the textures and get creative!
 
 
+## ClickCrystals Fork Development
+### Cloning Repository
+
+Hating the lack of features, or wanting new modules? Guess what? You can fork this repository and make
