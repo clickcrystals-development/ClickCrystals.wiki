@@ -242,13 +242,51 @@ public class Foo extends Command {
 }
 ```
 
-Keep in mind that all modules are registered in the main class `io.github.itzispyder.clickcrystals.ClickCrystals` in the `init()` method.
+Keep in mind that all commands are registered in the main class `io.github.itzispyder.clickcrystals.ClickCrystals` in the `init()` method.
 
 ```java
 system.addCommand(new Foo());
 ```
 
 
-### Created Custom Huds
+### Created Custom HUDs
 
+
+Custom HUDs are a bit complicated, but once you've grasped the concept of rendering GUI in Minecraft, you should be good to go. To simplify what you have to do for just simple text, we've made a text hud you can create. All text HUDs extend `io.github.itzispyder.clickcrystals.gui.hud.TextHud` and inherit its constructor. TextHud has one implementation method `getText()`.
+
+```java
+public class Foo extends TextHud {
+ 
+ public Foo() {
+  super("custom-hud", 0, 0, 50, 12);
+ }
+
+ @Override
+ public String getText() {
+  return /*custom text can be coordinates or anything*/;
+ }
+}
+```
+
+Normal HUDs can be more challenging to create for people who don't know how to render Minecraft GUI. Luckily, I've made `io.github.itzispyder.clickcrystals.util.RenderUtils` for facilitating 2D rendering. All text HUDs extend `io.github.itzispyder.clickcrystals.gui.hud.Hud` and inherit its constructor. Hud has one implementation method `render(DrawContext context)`.
+
+```java
+public class Foo extends Hud {
+ 
+ public Foo() {
+  super("custom-hud", 0, 0, 50, 12);
+ }
+
+ @Override
+ public void render(DrawContext context) {
+  RenderUtils.fill(getX(), getY(), getWidth(), getHeight(), 0x90FFFFFF);
+ }
+}
+```
+
+Keep in mind that all HUDs are registered in the main class `io.github.itzispyder.clickcrystals.ClickCrystals` in the `init()` method.
+
+```java
+system.addHud(new Foo());
+```
 
