@@ -39,12 +39,12 @@ Once a jar is decompiled, there should only be packages of dependencies mentione
 
 Downloading ClickCrystals is just as easy as getting any other Minecraft Fabric mod:
 1. Download [ClickCrystals](https://modrinth.com/mod/clickcrystals) from any of the provided official links above, then drag it into your `.minecraft/mods` folder. 
-2. To get to the `.minecraft/mods` folder, open up your windows start menu and search up `%appdata%`. Navigate to the folder named `.minecraft` and inside of it open the folder `mods`.
+2. To get to the `.minecraft/mods` folder, open up your Windows start menu and search up `%appdata%`. Navigate to the folder named `.minecraft` and inside of it open the folder `mods`.
 3. Download [Fabric API](https://modrinth.com/mod/fabric-api) `0.14.21` or above. Drop this into your `.minecraft/mods` folder as well.
 4. Download [Fabric Loader](https://fabricmc.net/use/installer/).
-5. Make sure that your Minecraft Launcher is **closed**, and open the Fabric Loader JAR. Select your target versions and click install.
+5. Make sure that your Minecraft Launcher is **closed**, and open the Fabric Loader JAR. Select your target versions and click Install.
 6. In your launcher, make sure you choose the correct fabric installation to launch, then launch your game.
-7. Your mod is now ready to go, read the content below to help you naviate through the mod.
+7. Your mod is now ready to go, read the content below to help you navigate through the mod.
 
 
 ## ClickCrystals Configuration and Management
@@ -65,18 +65,18 @@ screen.</p>
 <p>If you are still confused about how to open the custom GUI, then executing `,keybinds` could help! This would open up the custom key binds GUI and allow you to change the custom binds there.</p>
 
 
-### Naviagting and Using Module Settings
+### Navigating and Using Module Settings
 
 
-Once you have opened up your menu, a home page should pop up. Click on `View Modules` to explore what modules this mod has to offer. Each module is neatly sorted in its corresponding category. Once you have gotten used to what each module does and know what you want to toggle, `left-click` on the module button to toggle it on or off. There is also an option to `right-click` on the button to toggle the module's settings.
-
-<p></p>
-
-Now searching throught each category tab looking for one specific module can be a very tedious task. In addition to solving this issue, we've provided a search menu. Look for a magnifying glass on the top left if you are still on the View Modules page, or towards the middle if you are on the Home Page. The Home Page has a search bar on the top of the screen, begin typing your query there.
+Once you have opened up your menu, a home page should pop up. Click on `View Modules` to explore what modules this mod has to offer. Each module is neatly sorted into its corresponding category. Once you have gotten used to what each module does and know what you want to toggle, `left-click` on the module button to toggle it on or off. There is also an option to `right-click` on the button to toggle the module's settings.
 
 <p></p>
 
-Key bindings also have its own screen. On the same tab list where the mangifying glass is, there should be a keyboard icon too. Clicking on this would take you to the key binding managing screen. Do note that as of version `1.0.2`, left click and right click as well as other special keys are not supported as keybindings.
+Now searching through each category tab and looking for one specific module can be a very tedious task. In addition to solving this issue, we've provided a search menu. Look for a magnifying glass on the top left if you are still on the View Modules page, or towards the middle if you are on the Home Page. The Home Page has a search bar on the top of the screen, begin typing your query there.
+
+<p></p>
+
+Key bindings also have their screen. On the same tab list where the magnifying glass is, there should be a keyboard icon too. Clicking on this would take you to the key binding managing screen. Do note that as of version `1.0.2`, left click and right click as well as other special keys are not supported as keybindings.
 
 
 ### Configuration and Settings
