@@ -26,6 +26,44 @@ Just like how you would create a normal texture pack, follow the steps below:
 
 
 ## ClickCrystals Fork Development
-### Cloning Repository
+### Forking and Cloning Repository
 
-Hating the lack of features, or wanting new modules? Guess what? You can fork this repository and make
+
+Hating the lack of features, or wanting new modules? Guess what? You can fork this repository and make your own versions of ClickCrystals! `(DISCLAIMER: DO NOT MARKET AS OWN WITHOUT GIVING US CREDIT!)`
+
+To set up your environment for making your own version of ClickCrystals:
+1. Clone this repository or Github. (It does not matter if you make it public or private.)
+2. Make sure you have your IDE ready
+3. You would also want to make sure Git Desktop is downloaded to your computer
+4. In your IDE projects folder, open up the command prompt and type in `git clone <your cloned repository link>`
+5. Load up the project in your IDE and get creative!
+
+
+### Creating New Modules
+
+
+Modules can be created by creating a Java class under the `modules.modules` package. It is best to note that creating a Module Java file directly under the `modules` can result in a structure looking rather unorganized. Your new Java class should extend the `io.github.itzispyder.clickcrystals.modules.Module` class.
+
+```java
+public class Foo extends Module {
+
+}
+```
+
+It is also important to implement the abstract methods from the Module class you extended from. 
+
+```java
+public class Foo extends Module {
+
+ @Override
+ public void onEnable() {
+ 
+ }
+
+ @Override
+ public void onDisable() {
+
+ }
+}
+
+If your new module is going to be firing events, it is important to implement the `io.github.itzispyder.clickcrystals.events.Listener` interface After implementing the Listener interface, you would want to include a way to register this interface.
