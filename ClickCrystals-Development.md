@@ -212,7 +212,7 @@ public class Foo extends Event implements Cancellable {
 ### Creating Custom Commands
 
 
-Our custom commands are made using `Brigadier`, a powerful and fast command managing system by my Mojang. Our Command class is located in the package `io.github.itzispyder.clickcrystals.commands` package, and any custom commands should be created in its subpackage `io.github.itzispyder.clickcrystals.commands.commands`. Any commands should extends the `io.github.itzispyder.clickcrystals.commands.Command` class, and inherit its constructor. 
+Our custom commands are made using `Brigadier`, a powerful and fast command managing system by my Mojang. Our Command class is located in the package `io.github.itzispyder.clickcrystals.commands` package, and any custom commands should be created in its subpackage `io.github.itzispyder.clickcrystals.commands.commands`. Any commands should extend the `io.github.itzispyder.clickcrystals.commands.Command` class, and inherit its constructor. 
 
 ```java
 public class Foo extends Command {
@@ -249,7 +249,7 @@ system.addCommand(new Foo());
 ```
 
 
-### Created Custom HUDs
+### Creating Custom HUDs
 
 
 Custom HUDs are a bit complicated, but once you've grasped the concept of rendering GUI in Minecraft, you should be good to go. To simplify what you have to do for just simple text, we've made a text hud you can create. All text HUDs extend `io.github.itzispyder.clickcrystals.gui.hud.TextHud` and inherit its constructor. TextHud has one implementation method `getText()`.
