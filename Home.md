@@ -47,7 +47,7 @@ Do you qualify? [Apply Now!](https://discord.gg/tMaShNzNtP)
 ## About Us
 
 
-The ever-evolving world of Minecraft modding introduces ClickCrystals, a mod designed to reimagine the way players approach hot-keying within the game. While discussions about its implications spark debate, it’s important to delve deeper into the mod’s true essence and impact.
+The ever-evolving world of Minecraft modding introduces ClickCrystals, a mod designed to reimagine the way players approach hot-keying within the game. While discussions about its implications spark debate, it’s important to dive deeper into the mod’s true essence and impact.
 
 ClickCrystals seeks to address a common concern: the complexity of hot-keying in Minecraft. This mod aims to enhance the user experience by streamlining hotkey actions, offering ease and convenience without introducing unfair advantages. We are constantly emphasizing that the mod does not include built-in macros, placing a spotlight on its purpose as a tool to simplify gameplay mechanics.
 
