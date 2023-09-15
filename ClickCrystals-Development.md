@@ -212,7 +212,7 @@ public class Foo extends Event implements Cancellable {
 ### Creating Custom Commands
 
 
-Our custom commands are made using `Brigadier`, a powerful and fast command managing system by my Mojang. Our Command class is located in the package `io.github.itzispyder.clickcrystals.commands` package, and any custom commands should be created in its subpackage `io.github.itzispyder.clickcrystals.commands.commands`. Any commands should extend the `io.github.itzispyder.clickcrystals.commands.Command` class, and inherit its constructor. 
+Our custom commands are made using `Brigadier`, a powerful and fast command managing system by Minecraft Mojang. Our Command class is located in the package `io.github.itzispyder.clickcrystals.commands` package, and any custom commands should be created in its subpackage `io.github.itzispyder.clickcrystals.commands.commands`. Any commands should extend the `io.github.itzispyder.clickcrystals.commands.Command` class, and inherit its constructor. 
 
 ```java
 public class Foo extends Command {
