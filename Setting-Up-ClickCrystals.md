@@ -26,11 +26,11 @@ Once a jar is decompiled, there should only be packages of dependencies mentione
 - https://modrinth.com/resourcepack/clickcrystalsplus-pack
 
 **Fake Advertisements to watch out for**
-- https://www.9minecraft.net/click-crystals-mod/
-- https://cursefire.com/minecraft/mc-mods/clickcrystals
-- https://curseforge.com/minecraft/mc-mods/clickcrystals
-- https://curseforge.com/minecraft/mc-mods/clickcrystal
-- https://www.youtube.com/watch?v=GGm2HInk9DE
+- https://www[.]9minecraft[.]net/click-crystals-mod/
+- https://cursefire[.]com/minecraft/mc-mods/clickcrystals
+- https://curseforge[.]com/minecraft/mc-mods/clickcrystals
+- https://curseforge[.]com/minecraft/mc-mods/clickcrystal
+- https://www[.]youtube[.]com/watch?v=GGm2HInk9DE
 - *Please report any false advertisements of ClickCrystals to me or obvWolf. Other discord communities with the name of ClickCrystal or ClickCrystals are also fake.*
 
 
