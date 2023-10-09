@@ -104,6 +104,22 @@ public class Foo extends Module implements Listener {
 }
 ```
 
+The tasks above may be found tedious, so there is also a way to simplify the creation of listener-type modules.
+
+```java
+public class Foo extends ListenerModule {
+
+ public Foo() {
+  super("foo-module", Categories.MISC, "A custom module that I've made!");
+ }
+
+ @EventHandler // event annotation
+ private void foo(/*Target Event*/) {
+  // do something
+ }
+}
+```
+
 While creating your module, there are a few helper util classes that you may want to know about. The utils can be found under the package `io.github.itzispyder.clickcrystals.util` These include:
 - `HotbarUtils` which swaps to items in the hotbar, or getting in-hand items.
 - `InvUtils` or inventory utils, sends inventory packets like swapping to offhand or clicking on items, or even dropping items.
