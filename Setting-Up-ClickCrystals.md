@@ -82,9 +82,9 @@ Key bindings also have their screen. On the same tab list where the magnifying g
 ### Configuration and Settings
 
 
-When it comes to saving configs and settings, ClickCrystals uses a method that differs from most clients. Some may find this annoying while others may find it more useful. 
-For module settings, each module's config is saved in a separate file in the folder `.minecraft/ClickCrystalsClient/modules`. Each module file is saved in JSON format inside of a JSON file. You can share these JSON files with your friends and they will get the same module settings that you have for __that specific module__.
+ClickCrystals [1.0.3] has one main config file for everything, making it easier to share with others.
+This file is located in `.minecraft/ClickCrystalsClient/config.json`.
 
-In-game HUDs and other accessories like keybindings are saved in a separate file `.minecraft/ClickCrystalsClient/config.json`. Be mindful that module configs are not saved here, but in the files that are mentioned in the paragraph above. To apply your changes to the config, you would have to restart your client.
+Your changes to this file can only be effective when the Minecraft client is not running. To make changes, exit the game, and relaunch when your changes have been applied.
 
 If you ever experience issues with crashing because your SilkTouch module is bound to a key bind, you can always delete `silk-touch.json` in `.minecraft/ClickCrystalsClient/modules`. Sometimes updates may also require you to delete configs. In this case, just simply delete the folder `.minecraft/ClickCrystalsClient`.
