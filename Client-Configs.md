@@ -7,7 +7,9 @@ If you want your configs to be viewable here as well, dm **ImproperIssues#0** on
 - [ImproperIssues Config](https://github.com/ItziSpyder/ClickCrystals/wiki/Client-Configs#improperissues-config)
 - [Default Config](https://github.com/ItziSpyder/ClickCrystals/wiki/Client-Configs#default-config)
 
-### ImproperIssues Config
+---
+
+#### ImproperIssues Config
 - Undetectable config
 - Useful and keeps things tidy
 - [table of contents](https://github.com/ItziSpyder/ClickCrystals/wiki/Client-Configs#table-of-contents)
@@ -790,7 +792,7 @@ If you want your configs to be viewable here as well, dm **ImproperIssues#0** on
 }
 ```
 
-### Default Config
+#### Default Config
 - Default generated
 - [table of contents](https://github.com/ItziSpyder/ClickCrystals/wiki/Client-Configs#table-of-contents)
 
