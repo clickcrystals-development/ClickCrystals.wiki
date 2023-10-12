@@ -89,4 +89,4 @@ Your changes to this file can only be effective when the Minecraft client is not
 
 If you ever experience issues with crashing because your SilkTouch module is bound to a key bind, you can always delete `silk-touch.json` in `.minecraft/ClickCrystalsClient/modules`. Sometimes updates may also require you to delete configs. In this case, just simply delete the folder `.minecraft/ClickCrystalsClient`.
 
-If you are having troubles with config, [here is my (ImproperIssues) config!](https://github.com/itzispyder/clickcrystals/wiki/ImproperIssues-Config)
+If you are having troubles with config, [here is my (ImproperIssues) config!](https://github.com/ItziSpyder/ClickCrystals/wiki/ImproperIssues%E2%80%90Config)
