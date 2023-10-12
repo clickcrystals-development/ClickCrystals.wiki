@@ -19,6 +19,7 @@ ClickCrystals is open source and always will be. The code is also NOT obfuscated
 Once a jar is decompiled, there should only be packages of dependencies mentioned in MY VERSION of `build.gradle`, if anything else were to appear, __dispose of the jar immediately__
 
 **Official links**
+- https://itzispyder.github.io/clickcrystals (recommended)
 - https://modrinth.com/mod/clickcrystals (recommended)
 - https://github.com/itzispyder/clickcrystals
 - https://www.planetminecraft.com/mods/?keywords=clickcrystals
