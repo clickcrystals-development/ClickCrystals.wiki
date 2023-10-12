@@ -1,3 +1,16 @@
+# Welcome to the Page of Configs
+Configs can be found here to make your crystal clicking experience even better!
+<br>
+If you want your configs to be viewable here as well, dm **ImproperIssues#0** on Discord!
+
+## Table of Contents
+- [ImproperIssues Config](https://github.com/ItziSpyder/ClickCrystals/wiki/ImproperIssues%E2%80%90Config#improperissues-config)
+- [Default Config](https://github.com/ItziSpyder/ClickCrystals/wiki/ImproperIssues%E2%80%90Config#default-config)
+
+### ImproperIssues Config
+- Undetectable config
+- Useful and keeps things tidy
+- [table of contents](https://github.com/ItziSpyder/ClickCrystals/wiki/ImproperIssues%E2%80%90Config#table-of-contents)
 
 ```json
 {
