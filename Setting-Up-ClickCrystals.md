@@ -88,3 +88,5 @@ This file is located in `.minecraft/ClickCrystalsClient/config.json`.
 Your changes to this file can only be effective when the Minecraft client is not running. To make changes, exit the game, and relaunch when your changes have been applied.
 
 If you ever experience issues with crashing because your SilkTouch module is bound to a key bind, you can always delete `silk-touch.json` in `.minecraft/ClickCrystalsClient/modules`. Sometimes updates may also require you to delete configs. In this case, just simply delete the folder `.minecraft/ClickCrystalsClient`.
+
+If you are having troubles with config, [here is my (ImproperIssues) config!](https://github.com/itzispyder/clickcrystals/wiki/ImproperIssues-Config)
