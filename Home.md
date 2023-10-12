@@ -19,6 +19,7 @@ Why are you here today?
 - [How do I open menu?](https://github.com/ItziSpyder/ClickCrystals/wiki/Setting-Up-ClickCrystals#opening-menu)
 - [What do I do after I open the menu?](https://github.com/ItziSpyder/ClickCrystals/wiki/Setting-Up-ClickCrystals#navigating-and-using-module-settings)
 - [How do I delete or manage config files?](https://github.com/ItziSpyder/ClickCrystals/wiki/Setting-Up-ClickCrystals#configuration-and-settings)
+- [I want to see other people's example configs](https://github.com/ItziSpyder/ClickCrystals/wiki/Client-Configs#table-of-contents)
 - [How do I change the look of ClickCrystals menu?](https://github.com/ItziSpyder/ClickCrystals/wiki/ClickCrystals-Development#resourcetexture-pack-development)
 - [How do I create custom modules?](https://github.com/ItziSpyder/ClickCrystals/wiki/ClickCrystals-Development#clickcrystals-fork-development)
 - [How do I fork ClickCrytals?](https://github.com/ItziSpyder/ClickCrystals/wiki/ClickCrystals-Development#forking-and-cloning-repository)
