@@ -28,7 +28,7 @@ If you want your configs to be viewable here as well, dm **ImproperIssues#0** on
     "crosshair-hud": {
       "x": 10,
       "y": 165,
-      "width": 120,
+      "width": 60,
       "height": 12
     },
     "cps-hud": {
@@ -44,8 +44,8 @@ If you want your configs to be viewable here as well, dm **ImproperIssues#0** on
       "height": 0
     },
     "clock-hud": {
-      "x": 301,
-      "y": 66,
+      "x": 298,
+      "y": 86,
       "width": 48,
       "height": 12
     },
@@ -58,38 +58,44 @@ If you want your configs to be viewable here as well, dm **ImproperIssues#0** on
     "biome-hud": {
       "x": 10,
       "y": 135,
-      "width": 120,
+      "width": 67,
       "height": 12
     },
     "pos-hud": {
       "x": 10,
-      "y": 120,
-      "width": 120,
+      "y": 119,
+      "width": 60,
       "height": 12
-    },
-    "icon-hud": {
-      "x": 351,
-      "y": 92,
-      "width": 120,
-      "height": 30
     },
     "direction-hud": {
       "x": 10,
       "y": 150,
-      "width": 120,
+      "width": 66,
       "height": 12
+    },
+    "icon-hud": {
+      "x": 511,
+      "y": 196,
+      "width": 120,
+      "height": 30
     },
     "ping-hud": {
       "x": 10,
-      "y": 23,
-      "width": 34,
+      "y": 25,
+      "width": 28,
       "height": 12
     },
     "target-hud": {
-      "x": 260,
-      "y": 34,
+      "x": 262,
+      "y": 25,
       "width": 120,
-      "height": 32
+      "height": 12
+    },
+    "rotation-hud": {
+      "x": 10,
+      "y": 180,
+      "width": 90,
+      "height": 12
     },
     "fps-hud": {
       "x": 10,
@@ -97,11 +103,11 @@ If you want your configs to be viewable here as well, dm **ImproperIssues#0** on
       "width": 45,
       "height": 12
     },
-    "rotation-hud": {
-      "x": 10,
-      "y": 180,
-      "width": 120,
-      "height": 24
+    "resource-hud": {
+      "x": 606,
+      "y": 73,
+      "width": 20,
+      "height": 94
     },
     "color-overlay-hud": {
       "x": 0,
@@ -123,23 +129,23 @@ If you want your configs to be viewable here as well, dm **ImproperIssues#0** on
       },
       "stringEntries": {}
     },
-    "full-bright": {
-      "id": "full-bright",
-      "objectEntries": {},
-      "integerEntries": {
-        "module-toggle-keybind": 72
-      },
-      "doubleEntries": {},
-      "booleanEntries": {
-        "module-enabled": false
-      },
-      "stringEntries": {}
-    },
     "click-crystal": {
       "id": "click-crystal",
       "objectEntries": {},
       "integerEntries": {
         "module-toggle-keybind": 71
+      },
+      "doubleEntries": {},
+      "booleanEntries": {
+        "module-enabled": true
+      },
+      "stringEntries": {}
+    },
+    "full-bright": {
+      "id": "full-bright",
+      "objectEntries": {},
+      "integerEntries": {
+        "module-toggle-keybind": 72
       },
       "doubleEntries": {},
       "booleanEntries": {
@@ -262,7 +268,7 @@ If you want your configs to be viewable here as well, dm **ImproperIssues#0** on
       "id": "client-crystals",
       "objectEntries": {},
       "integerEntries": {
-        "module-toggle-keybind": 71
+        "module-toggle-keybind": 256
       },
       "doubleEntries": {},
       "booleanEntries": {
@@ -272,6 +278,18 @@ If you want your configs to be viewable here as well, dm **ImproperIssues#0** on
     },
     "shield-switch": {
       "id": "shield-switch",
+      "objectEntries": {},
+      "integerEntries": {
+        "module-toggle-keybind": 256
+      },
+      "doubleEntries": {},
+      "booleanEntries": {
+        "module-enabled": false
+      },
+      "stringEntries": {}
+    },
+    "gap-swap": {
+      "id": "gap-swap",
       "objectEntries": {},
       "integerEntries": {
         "module-toggle-keybind": 256
@@ -298,18 +316,6 @@ If you want your configs to be viewable here as well, dm **ImproperIssues#0** on
         "enemy-death-message": "\u00267\u0026n%player% \u00268\u0026o died after popping \u00267\u0026o(\u0026e%pops%\u00267\u0026o) \u00268totems!",
         "enemy-pop-message": "\u00267\u0026n%player% \u00268\u0026o popped \u00267\u0026o(\u0026e%pops%\u00267\u0026o) \u00268totems!"
       }
-    },
-    "gap-swap": {
-      "id": "gap-swap",
-      "objectEntries": {},
-      "integerEntries": {
-        "module-toggle-keybind": 256
-      },
-      "doubleEntries": {},
-      "booleanEntries": {
-        "module-enabled": false
-      },
-      "stringEntries": {}
     },
     "health-as-bar": {
       "id": "health-as-bar",
@@ -338,7 +344,19 @@ If you want your configs to be viewable here as well, dm **ImproperIssues#0** on
         "module-enabled": true,
         "on-sword": true,
         "on-anchor": true,
-        "on-crystal": false
+        "on-crystal": true
+      },
+      "stringEntries": {}
+    },
+    "crystal-speed": {
+      "id": "crystal-speed",
+      "objectEntries": {},
+      "integerEntries": {
+        "module-toggle-keybind": 256
+      },
+      "doubleEntries": {},
+      "booleanEntries": {
+        "module-enabled": true
       },
       "stringEntries": {}
     },
@@ -356,18 +374,6 @@ If you want your configs to be viewable here as well, dm **ImproperIssues#0** on
       "stringEntries": {
         "cursor-action": "HOVER_TOTEM"
       }
-    },
-    "crystal-speed": {
-      "id": "crystal-speed",
-      "objectEntries": {},
-      "integerEntries": {
-        "module-toggle-keybind": 256
-      },
-      "doubleEntries": {},
-      "booleanEntries": {
-        "module-enabled": true
-      },
-      "stringEntries": {}
     },
     "anti-crash": {
       "id": "anti-crash",
@@ -411,21 +417,35 @@ If you want your configs to be viewable here as well, dm **ImproperIssues#0** on
       },
       "stringEntries": {}
     },
+    "tnt-swap": {
+      "id": "tnt-swap",
+      "objectEntries": {},
+      "integerEntries": {
+        "module-toggle-keybind": 256
+      },
+      "doubleEntries": {},
+      "booleanEntries": {
+        "module-enabled": false,
+        "instant": false
+      },
+      "stringEntries": {}
+    },
     "in-game-huds": {
       "id": "in-game-huds",
       "objectEntries": {},
       "integerEntries": {
-        "color-alpha": 98,
-        "color-green": 0,
-        "color-blue": 0,
+        "color-alpha": 64,
+        "color-green": 205,
+        "color-blue": 223,
         "module-toggle-keybind": 256,
-        "color-red": 0
+        "color-red": 7
       },
       "doubleEntries": {
         "target-hud-stay-time": 600.0
       },
       "booleanEntries": {
-        "render-hud-borders": false,
+        "render-hud-borders": true,
+        "render-resource-hud": true,
         "module-enabled": true,
         "render-icon-hud": false,
         "render-clock-hud": true,
@@ -442,19 +462,6 @@ If you want your configs to be viewable here as well, dm **ImproperIssues#0** on
       "stringEntries": {
         "clock-hud-hour-display": "HOUR_12"
       }
-    },
-    "tnt-swap": {
-      "id": "tnt-swap",
-      "objectEntries": {},
-      "integerEntries": {
-        "module-toggle-keybind": 256
-      },
-      "doubleEntries": {},
-      "booleanEntries": {
-        "module-enabled": false,
-        "instant": false
-      },
-      "stringEntries": {}
     },
     "render-own-name": {
       "id": "render-own-name",
@@ -481,19 +488,6 @@ If you want your configs to be viewable here as well, dm **ImproperIssues#0** on
       },
       "stringEntries": {}
     },
-    "next-block": {
-      "id": "next-block",
-      "objectEntries": {},
-      "integerEntries": {
-        "module-toggle-keybind": 256
-      },
-      "doubleEntries": {},
-      "booleanEntries": {
-        "should-raytrace": true,
-        "module-enabled": false
-      },
-      "stringEntries": {}
-    },
     "ghost-totem": {
       "id": "ghost-totem",
       "objectEntries": {},
@@ -508,11 +502,24 @@ If you want your configs to be viewable here as well, dm **ImproperIssues#0** on
         "render-mode": "Both"
       }
     },
+    "next-block": {
+      "id": "next-block",
+      "objectEntries": {},
+      "integerEntries": {
+        "module-toggle-keybind": 78
+      },
+      "doubleEntries": {},
+      "booleanEntries": {
+        "should-raytrace": true,
+        "module-enabled": true
+      },
+      "stringEntries": {}
+    },
     "glowing-entities": {
       "id": "glowing-entities",
       "objectEntries": {},
       "integerEntries": {
-        "module-toggle-keybind": 256
+        "module-toggle-keybind": 70
       },
       "doubleEntries": {},
       "booleanEntries": {
@@ -529,36 +536,6 @@ If you want your configs to be viewable here as well, dm **ImproperIssues#0** on
       "doubleEntries": {},
       "booleanEntries": {
         "module-enabled": true
-      },
-      "stringEntries": {}
-    },
-    "armor-hud": {
-      "id": "armor-hud",
-      "objectEntries": {},
-      "integerEntries": {
-        "module-toggle-keybind": 256
-      },
-      "doubleEntries": {
-        "enemy-tracking-distance": 15.0
-      },
-      "booleanEntries": {
-        "show-enemy-info": true,
-        "show-offhand-item": true,
-        "module-enabled": true,
-        "show-mainhand-item": true,
-        "left-side": false
-      },
-      "stringEntries": {}
-    },
-    "sword-swap": {
-      "id": "sword-swap",
-      "objectEntries": {},
-      "integerEntries": {
-        "module-toggle-keybind": 256
-      },
-      "doubleEntries": {},
-      "booleanEntries": {
-        "module-enabled": false
       },
       "stringEntries": {}
     },
@@ -590,6 +567,32 @@ If you want your configs to be viewable here as well, dm **ImproperIssues#0** on
       },
       "stringEntries": {}
     },
+    "sword-swap": {
+      "id": "sword-swap",
+      "objectEntries": {},
+      "integerEntries": {
+        "module-toggle-keybind": 256
+      },
+      "doubleEntries": {},
+      "booleanEntries": {
+        "module-enabled": false
+      },
+      "stringEntries": {}
+    },
+    "armor-hud": {
+      "id": "armor-hud",
+      "objectEntries": {},
+      "integerEntries": {
+        "module-toggle-keybind": 256
+      },
+      "doubleEntries": {},
+      "booleanEntries": {
+        "module-enabled": true
+      },
+      "stringEntries": {
+        "hand-option": "MAIN_HAND"
+      }
+    },
     "pearl-switch": {
       "id": "pearl-switch",
       "objectEntries": {},
@@ -616,7 +619,7 @@ If you want your configs to be viewable here as well, dm **ImproperIssues#0** on
       },
       "booleanEntries": {
         "module-enabled": true,
-        "scroll-to-change": false
+        "scroll-to-change": true
       },
       "stringEntries": {}
     },
@@ -782,11 +785,35 @@ If you want your configs to be viewable here as well, dm **ImproperIssues#0** on
       },
       "doubleEntries": {},
       "booleanEntries": {
-        "module-enabled": false
+        "module-enabled": true
       },
       "stringEntries": {
         "Presence Details": "ClickCrystals on TOP!"
       }
+    },
+    "death-resprint": {
+      "id": "death-resprint",
+      "objectEntries": {},
+      "integerEntries": {
+        "module-toggle-keybind": 256
+      },
+      "doubleEntries": {},
+      "booleanEntries": {
+        "module-enabled": true
+      },
+      "stringEntries": {}
+    },
+    "entity-statuses": {
+      "id": "entity-statuses",
+      "objectEntries": {},
+      "integerEntries": {
+        "module-toggle-keybind": 256
+      },
+      "doubleEntries": {},
+      "booleanEntries": {
+        "module-enabled": true
+      },
+      "stringEntries": {}
     }
   }
 }
