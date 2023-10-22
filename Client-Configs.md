@@ -28,7 +28,7 @@ If you want your configs to be viewable here as well, dm **ImproperIssues#0** on
     "crosshair-hud": {
       "x": 10,
       "y": 165,
-      "width": 60,
+      "width": 120,
       "height": 12
     },
     "cps-hud": {
@@ -46,7 +46,7 @@ If you want your configs to be viewable here as well, dm **ImproperIssues#0** on
     "clock-hud": {
       "x": 298,
       "y": 86,
-      "width": 48,
+      "width": 42,
       "height": 12
     },
     "module-list-text-hud": {
@@ -58,19 +58,19 @@ If you want your configs to be viewable here as well, dm **ImproperIssues#0** on
     "biome-hud": {
       "x": 10,
       "y": 135,
-      "width": 67,
+      "width": 120,
       "height": 12
     },
     "pos-hud": {
       "x": 10,
       "y": 119,
-      "width": 60,
+      "width": 120,
       "height": 12
     },
     "direction-hud": {
       "x": 10,
       "y": 150,
-      "width": 66,
+      "width": 120,
       "height": 12
     },
     "icon-hud": {
@@ -82,19 +82,19 @@ If you want your configs to be viewable here as well, dm **ImproperIssues#0** on
     "ping-hud": {
       "x": 10,
       "y": 25,
-      "width": 28,
+      "width": 34,
       "height": 12
     },
     "target-hud": {
       "x": 262,
       "y": 25,
       "width": 120,
-      "height": 12
+      "height": 55
     },
     "rotation-hud": {
       "x": 10,
       "y": 180,
-      "width": 90,
+      "width": 120,
       "height": 12
     },
     "fps-hud": {
@@ -519,11 +519,11 @@ If you want your configs to be viewable here as well, dm **ImproperIssues#0** on
       "id": "glowing-entities",
       "objectEntries": {},
       "integerEntries": {
-        "module-toggle-keybind": 70
+        "module-toggle-keybind": 72
       },
       "doubleEntries": {},
       "booleanEntries": {
-        "module-enabled": false
+        "module-enabled": true
       },
       "stringEntries": {}
     },
@@ -550,7 +550,7 @@ If you want your configs to be viewable here as well, dm **ImproperIssues#0** on
         "Fill": true,
         "Meme": false,
         "Crosshair icon": false,
-        "module-enabled": true,
+        "module-enabled": false,
         "Border": false
       },
       "stringEntries": {}
@@ -658,16 +658,16 @@ If you want your configs to be viewable here as well, dm **ImproperIssues#0** on
       },
       "doubleEntries": {
         "mentions-pitch": 2.0,
-        "mentions-volume": 1.0
+        "mentions-volume": 10.0
       },
       "booleanEntries": {
         "mentions": true,
-        "module-enabled": false
+        "module-enabled": true
       },
       "stringEntries": {
         "text-font-style": "Normal",
-        "chat-suffix": "",
-        "chat-prefix": ""
+        "chat-suffix": "\"}",
+        "chat-prefix": "{\"text\":\""
       }
     },
     "silk-touch": {
@@ -690,7 +690,7 @@ If you want your configs to be viewable here as well, dm **ImproperIssues#0** on
       },
       "doubleEntries": {},
       "booleanEntries": {
-        "module-enabled": true
+        "module-enabled": false
       },
       "stringEntries": {}
     },
@@ -811,7 +811,7 @@ If you want your configs to be viewable here as well, dm **ImproperIssues#0** on
       },
       "doubleEntries": {},
       "booleanEntries": {
-        "module-enabled": true
+        "module-enabled": false
       },
       "stringEntries": {}
     }
