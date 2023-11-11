@@ -45,6 +45,69 @@ Below is a table of current CCS command lines that are available for custom modu
 
 
 
+## Create Modules Using CCS
+
+### CCS Script Files
+All CCS modules should be in CCS script files. Script files are read from the folder `.minecraft/ClickCrystalsClient/scripts/`, so it is crucial to create your CCS script files there. All CCS script files should have the file name extension `.ccs` or *they will be skipped*.
+
+### CCS Errors and Exceptions
+When creating any code, not matter what script or language, errors are to be excepted. We made sure that CCS provides a clean print in the console of what error has occurred, and where it came from:
+
+```
+Error found in ClickScript command execution:
+    from: io.github.itzispyder.clickcrystals.client.clickscript.exceptions
+    type: UnknownCommandException
+    message: 'No such command found'
+
+    execution-details:
+    -name: 'this'
+    -command: 'this is NOT a command'
+    -location: [line 7 at '.minecraft/ClickCrystalsClient/scripts.css']
+```
+
+
+### Module name declaration
+All CCS modules should have a name declaration before anything. The next part, although optional is to give the module a description as well.
+
+```
+module create foo
+description Foo's description
+```
+
+### CCS Comments
+CCS comments are similar to that of Java, just use double slashes like so: `//`
+
+```
+// module declaration
+module create foo
+description Foo's description
+
+// module contents...
+```
+
+### Module contents
+After creating the module's name and description, that's it! All you gotta do now is to register some events for the module to function in game. You can type any CCS command line (or as you know, `<CCS args...>`) below the module declaration.
+
+```
+// module declaration
+module create foo
+description Foo's description
+
+// module contents...
+on right_click if holding :diamond say /give @s diamond
+```
+
+
+
+## Reloading CCS
+All CCS script files (`.ccs` in `.minecraft/ClickCrystalsClient/scripts/xxx.ccs`) can be reloaded by simply executing our custom client command 
+
+```
+,ccs reload-scripts`
+```
+
+Do note that upon reload CCS scripts, all custom CCS modules will disable. CCS modules save to the same config that other modules do.
+
 
 
 
