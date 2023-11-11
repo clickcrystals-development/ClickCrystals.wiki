@@ -137,7 +137,13 @@ description Spam hits a player when you look at them
 on tick if target_entity :player input attack
 ```
 
+```
+module create macro-spawn
+description /spawn
 
+on tick say /spawn
+on tick module disable macro-spawn
+```
 
 
 
