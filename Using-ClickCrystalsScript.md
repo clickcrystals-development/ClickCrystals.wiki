@@ -130,6 +130,12 @@ on right_click if holding #sword wait 0.05 if_not holding #sword switch #sword
 on right_click if holding #sword switch #splash_potion
 ```
 
+```
+module create trigger-bot
+description Spam hits a player when you look at them
+
+on tick if target_entity :player input attack
+```
 
 
 
