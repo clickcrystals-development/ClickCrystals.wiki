@@ -50,6 +50,8 @@ Below is a table of current CCS command lines that are available for custom modu
 ### CCS Script Files
 All CCS modules should be in CCS script files. Script files are read from the folder `.minecraft/ClickCrystalsClient/scripts/`, so it is crucial to create your CCS script files there. All CCS script files should have the file name extension `.ccs` or *they will be skipped*.
 
+You can have more than one CCS modules all in one CCS script file, but it is recommended to create them separately for organization and tidiness.
+
 ### CCS Errors and Exceptions
 When creating any code, not matter what script or language, errors are to be excepted. We made sure that CCS provides a clean print in the console of what error has occurred, and where it came from:
 
@@ -107,6 +109,27 @@ All CCS script files (`.ccs` in `.minecraft/ClickCrystalsClient/scripts/xxx.ccs`
 ```
 
 Do note that upon reload CCS scripts, all custom CCS modules will disable. CCS modules save to the same config that other modules do.
+
+
+## Our Examples
+
+```
+module create silk-touch
+description Makes any tool silk touch - "I_Got_You_Dead"
+
+on tick say I just made my tool silk touch, this is not possible and I will now crash my game.
+on tick module disable silk-touch
+on tick exit -1
+```
+
+```
+module create potion-switch
+description Right click your sword to throw a potion
+
+on right_click if holding #sword switch #splash_potion
+on right_click if holding #sword wait 0.05 if_not holding #sword switch #sword
+```
+
 
 
 
