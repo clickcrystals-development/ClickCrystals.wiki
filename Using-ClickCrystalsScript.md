@@ -12,13 +12,15 @@ CCS Command Lines have a variety of commands with their own specific arguments. 
 |:-|:-|:-|
 | `<CCS args...>` | Any command line | Any CCS command line |
 | `<N>` | A number | Decimal or whole number depending on the command line | 
-| `<item>`, `<block>` | An item, `:` means direction name, `#` means name contains | `#sword`, `#totem`, `:totem_of_undying`, `#glass`, etc. |
+| `<item>`, `<block>`, `<entity>` | An item, `:` means direct name, `#` means name contains | `#sword`, `#totem`, `:totem_of_undying`, `#glass`, etc. |
 | `<message>` | A string | Any string/text |
 | `<input>` | User input type | `attack`, `use`, `forward`, `backward`, `strafe_left`, `strafe_right` |
-| `<event>` | Event listener type | `left_click`, `right_click`, `middle_click`, `left_release`, `right_release`, `middle_release`, `break_block`, `place_block`, `interact_block`, `punch_block`, `tick` |
+| `<event>` | Event listener type | `left_click`, `right_click`, `middle_click`, `left_release`, `right_release`, `middle_release`, `break_block`, `place_block`, `interact_block`, `punch_block`, `tick`, `item_use`, `item_consume` |
 | `<condition type>` | Conditions for blocks and items | `inventory_has`, `hotbar_has`, `target_block`, `target_entity`, `holding` |
 | module: `<action>` | Module action | `create`, `enable`, `disable` |
 | module: `<name>` | A module ID, spaces should be `-` instead, all lowercase letters | `custom-module`, `new-module`, etc. |
+| turn_to: `<what>` | A type of target | `nearest_entity`, `nearest_block` |
+| turn_to: `<on_finish>` | Executes a CCS command line when the camera rotation finishes | `on_finish <CCS args...>` |
 
 
 ## CCS Command Lines
@@ -41,6 +43,8 @@ Below is a table of current CCS command lines that are available for custom modu
 | if | Runs a CCS command line if condition satisfies | if `<condition type>` `<item/block>` | `if holding :diamond say Got a diamond`, `if target_block #glass say Glass` |
 | if_not | Runs a CCS command line if condition DOES NOT satisfy | if_not `<condition type>` `<item/block>` | `if_not target_entity :player say Not looking at player` |
 | send | Sends a message to the client player | send `<message>` | `send Hello World!` |
+| swap | Swaps item with offhand | swap | `swap` |
+| turn_to | Turns to nearest block or entity | turn_to `<what>` `<block/entity>` optional:`<on_finish>` | `turn_to nearest_entity :player`, `turn_to nearest_entity :player on_finish input attack` |
 
 
 
@@ -145,6 +149,12 @@ on tick say /spawn
 on tick module disable macro-spawn
 ```
 
+```
+module create right-click-aim
+description Real not hax
+
+on right_click if holding #sword turn_to nearest_entity :player on_finish input attack
+```
 
 
 
