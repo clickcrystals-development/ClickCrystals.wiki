@@ -5,6 +5,22 @@ aka ClickScript or CCS- a fast and easy way to create modules from simple swappi
 Not enough modules? Your wonderful ideas aren't getting accepted? Want private features but don't know how to code? No worries, make your own modules with ClickCrystalsScripts (CCS)!
 
 
+## CCS Command Arguments
+CCS Command Lines have a variety of commands with their own specific arguments. Below is a table of arguments and their behaviors.
+
+| Argument | Description | Possible values |
+|:-|:-|:-|
+| `<CCS args...>` | Any command line | Any CCS command line |
+| `<N>` | A number | Decimal or whole number depending on the command line | 
+| `<item>`, `<block>` | An item, `:` means direction name, `#` means name contains | `#sword`, `#totem`, `:totem_of_undying`, `#glass`, etc. |
+| `<message>` | A string | Any string/text |
+| `<input>` | User input type | `attack`, `use`, `forward`, `backward`, `strafe_left`, `strafe_right` |
+| `<event>` | Event listener type | `left_click`, `right_click`, `middle_click`, `left_release`, `right_release`, `middle_release`, `break_block`, `place_block`, `interact_block`, `punch_block`, `tick` |
+| `<condition type>` | Conditions for blocks and items | `inventory_has`, `hotbar_has`, `target_block`, `target_entity`, `holding` |
+| module: `<action>` | Module action | `create`, `enable`, `disable` |
+| module: `<name>` | A module ID, spaces should be `-` instead, all lowercase letters | `custom-module`, `new-module`, etc. |
+
+
 ## CCS Command Lines
 Below is a table of current CCS command lines that are available for custom module or util development.
 
@@ -22,10 +38,9 @@ Below is a table of current CCS command lines that are available for custom modu
 | say | Says or executes a command in chat | say `<message>` | `say Hello everyone`, `say /give @s diamond 64` |
 | input | Simulates a user input | input `<input>` | `input attack`, `input use`, `input forward`, `input strafe_left` |
 | wait | Waits for N seconds before running a CCS command line | wait `<N>` `<CCS args...>` | `wait 0.5`, `wait 3.7`, `wait 1` |
-| if | Runs a CCS command line if condition satisfies | if `<condition type>` `<value>` | `if holding :diamond say Got a diamond`, `if target_block #glass say Glass` |
-| if_not | Runs a CCS command line if condition DOES NOT satisfy | if_not `<condition type>` `<value>` | `if_not target_entity :player say Not looking at player` |
+| if | Runs a CCS command line if condition satisfies | if `<condition type>` `<item/block>` | `if holding :diamond say Got a diamond`, `if target_block #glass say Glass` |
+| if_not | Runs a CCS command line if condition DOES NOT satisfy | if_not `<condition type>` `<item/block>` | `if_not target_entity :player say Not looking at player` |
 | send | Sends a message to the client player | send `<message>` | `send Hello World!` |
-
 
 
 
