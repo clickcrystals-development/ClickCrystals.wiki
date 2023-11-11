@@ -126,8 +126,8 @@ on tick exit -1
 module create potion-switch
 description Right click your sword to throw a potion
 
-on right_click if holding #sword switch #splash_potion
 on right_click if holding #sword wait 0.05 if_not holding #sword switch #sword
+on right_click if holding #sword switch #splash_potion
 ```
 
 
