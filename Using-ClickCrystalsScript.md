@@ -5,6 +5,86 @@ aka ClickScript or CCS- a fast and easy way to create modules from simple swappi
 Not enough modules? Your wonderful ideas aren't getting accepted? Want private features but don't know how to code? No worries, make your own modules with ClickCrystalsScripts (CCS)!
 
 
+
+## Welcome to CCS
+A fast and __easy__ way to make modules using simple script commands!
+
+```yml
+Default Supported:
+- exit
+- print
+- throw
+- execute 
+- loop
+
+Module Management:
+- module create
+- module enable
+- module disable
+- description
+
+In-game Interactions:
+- switch
+- swap
+- wait
+- send
+- input forward
+- input backward
+- input strafe_left
+- input strafe_right
+- input sneak
+- input attack
+- input use
+- input lock_cursor
+- input unlock_cursor
+- turn_to nearest_entity
+- turn_to nearest_block
+- loop-period # with a hyphen this time!
+
+Events Registration:
+- on left_click
+- on right_click 
+- on middle_click
+- on left_release
+- on right_release
+- on middle_release
+- on break_block
+- on place_block
+- on interact_block
+- on punch_block
+- on tick
+- on item_use
+- on item_consume
+- on totem_pop
+- on death
+- on damage
+- on module_enable
+- on module_disable
+- on move_pos
+- on move_look
+- on key_press
+- on key_release
+
+If Conditions:
+- if inventory_has
+- if hotbar_has
+- if target_block
+- if target_entity
+- if holding
+- if off_holding
+- if entity_in_range
+- if block_in_range
+- if input_active
+- if attack_progress
+- if armor
+- if health
+- if pos_x
+- if pos_y
+- if pos_z
+```
+
+
+
 ## CCS Command Arguments
 CCS Command Lines have a variety of commands with their own specific arguments. Below is a table of arguments and their behaviors.
 
