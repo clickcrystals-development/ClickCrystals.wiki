@@ -36,7 +36,7 @@ Below is a table of current CCS command lines that are available for custom modu
 | loop | Loops any CCS command line N times | loop `<N>` `<CCS args...>` | `loop 5 print Hello World!` |
 | module | Module management | module `<action>` `<name>` | `module create my-first-module`, `module enable anchor-switch` |
 | description | Sets custom module's description | description `<message>` | `description This is my first module!` |
-| on | Registers an event listener | on `<event>` `<CCS args...>` | `on right_click if holding :diamond send This diamond is shiny!` |
+| on | Registers an event listener. The `key_press` and `key_release` events are the only exceptions where it takes in a 2nd argument for key value. | on `<event>` `<CCS args...>`, on `keypress` `<key>` | `on right_click if holding :diamond send This diamond is shiny!`, `on key_press e send You pressed e` |
 | switch | Searches for an item in your hotbar | switch `<item>` | `switch :end_crystal`, `switch #sword` |
 | say | Says or executes a command in chat | say `<message>` | `say Hello everyone`, `say /give @s diamond 64` |
 | input | Simulates a user input | input `<input>` | `input attack`, `input use`, `input forward`, `input strafe_left` |
@@ -50,7 +50,19 @@ Below is a table of current CCS command lines that are available for custom modu
 
 
 
-## Create Modules Using CCS
+## CCS If Conditions
+CCS's `if` conditions are a bit tricky, so I will dedicate an entire section talking about them.
+
+| Condition types | Why they are special | Examples |
+|:-|:-|:-|
+| `attack_progress`, `armor`, `health`, `pos_x`, `pos_y`, `pos_z` | Takes in `<eval>` argument | `if health <=5 send Low health!`, `if armor ==20 send Full armor!`, `turn_to nearest_entity :player on_finish if target_entity :player if attack_progress >=0.9 input attack` |
+| `entity_in_range`, `block_in_range` | Takes in 2 arguments, `<entity/block>` and `<N>`. For type and range in radius. | `if entity_in_range :creeper 5 send Creeper warning!`, `if block_in_range #diamond_ore 16 send Diamonds nearby!` |
+| `input_active` | Takes in an `<input>` argument instead | `on tick if input active use send You are right clicking!` |
+| ...the rest... | The rest just takes in a `<item/block/entity>` argument, as normal | ...as seen from examples in the previous tables... |
+
+
+
+## Creating Modules Using CCS
 
 ### CCS Script Files
 All CCS modules should be in CCS script files. Script files are read from the folder `.minecraft/ClickCrystalsClient/scripts/`, so it is crucial to create your CCS script files there. All CCS script files should have the file name extension `.ccs` or *they will be skipped*.
