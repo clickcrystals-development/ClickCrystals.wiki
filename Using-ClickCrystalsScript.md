@@ -68,7 +68,7 @@ Error found in ClickScript command execution:
     execution-details:
     -name: 'this'
     -command: 'this is NOT a command'
-    -location: [line 7 at '.minecraft/ClickCrystalsClient/scripts.css']
+    -location: [line 7 at '.minecraft/ClickCrystalsClient/scripts/test_script.ccs']
 ```
 
 
