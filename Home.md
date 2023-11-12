@@ -10,6 +10,7 @@ Here, we answer your frequently asked questions!
 
 
 Why are you here today?
+- [I need help with scripting](https://github.com/ItziSpyder/ClickCrystals/wiki/Using-ClickCrystalsScript)
 - [GIVE ME DISCORD INVITE RIGHT NOW!!!](https://discord.gg/tMaShNzNtP)
 - [I need to know more!!](https://github.com/ItziSpyder/ClickCrystals/wiki/Home#about-us)
 - [Can I apply for staff?](https://github.com/ItziSpyder/ClickCrystals/wiki/Home#looking-forward-to-becoming-staff)
