@@ -205,7 +205,7 @@ All CCS script files (`.ccs` in `.minecraft/ClickCrystalsClient/scripts/xxx.ccs`
 ,ccs reload-scripts
 ```
 
-Do note that upon reload CCS scripts, all custom CCS modules will disable. CCS modules save to the same config that other modules do.
+Do note that upon reloading CCS scripts, all custom CCS modules will disable. CCS modules save to the same config that other modules do.
 
 
 ## Our Examples
@@ -228,25 +228,46 @@ on right_click if holding #sword switch #splash_potion
 ```
 
 ```
-module create trigger-bot
-description Spam hits a player when you look at them
+// module declaration
+module create legit-auto-totem
+description Swaps to a totem in the hotbar and then to the offhand when a totem is popped
 
-on tick if target_entity :player input attack
+// module contents
+on totem_pop switch #totem
+on totem_pop wait 0.05 if holding #totem swap
 ```
 
 ```
-module create macro-spawn
-description /spawn
+module create command-macros
+description All kinds of command macros, add more in the script file!
 
-on tick say /spawn
-on tick module disable macro-spawn
+on key_press j say /spawn
+on key_press k say /home home
+on key_press l say /dupe
 ```
 
 ```
 module create right-click-aim
 description Real not hax
 
-on right_click if holding #sword turn_to nearest_entity :player on_finish input attack
+on right_click if holding #sword turn_to nearest_entity :player on_finish if attack_progress >=0.9 input attack
+```
+
+```
+module create auto-crystal
+description When holding crystal, you would automatically turn to nearest obsidian and start crystalling
+
+on tick if holding :end_crystal if_not target_block :obsidian turn_to nearest_block :obsidian
+
+// previous explosion blasted you backwards
+on tick if holding :end_crystal if target_block :obsidian input forward
+
+on tick if holding :end_crystal if target_block :obsidian input use
+
+// prevent the next explosion from blasting you too far away
+on tick if holding :end_crystal if target_entity :end_crystal input forward
+
+on tick if holding :end_crystal if target_entity :end_crystal input attack
 ```
 
 
