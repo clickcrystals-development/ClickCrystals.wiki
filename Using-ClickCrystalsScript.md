@@ -102,6 +102,16 @@ Commands that DO NOT support then chains:
 - exit
 ```
 
+Here is one example of a then chain:
+
+```
+// module declaration
+module create legit-auto-totem
+description Legit auto totem
+
+// module contents
+on totem_pop if hotbar_has #totem switch #totem wait 0.05 swap then switch back
+```
 
 
 ## Creating Modules Using CCS
