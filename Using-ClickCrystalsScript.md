@@ -77,9 +77,30 @@ CCS's `if` conditions are a bit tricky, so I will dedicate an entire section tal
 ## "Then" chains
 As a recent addition to the script, then chains get pretty tricky to understand since they only work on some commands. Then chains can only be applied when the command does not already accept `<CCS args...>` at the end and only has a few arguments.
 
+```yml
 Commands that support then chains:
-- 
+- input
+- module
+- switch
+- swap
+- turn_to
 
+Commands that you might think support then chains but directly executes commands instead:
+- if
+- if_not
+- wait
+- on
+- loop
+- loop_period
+
+Commands that DO NOT support then chains:
+- print
+- throw
+- execute
+- say
+- send
+- exit
+```
 
 
 
