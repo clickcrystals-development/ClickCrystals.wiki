@@ -133,7 +133,7 @@ Below is a table of current CCS command lines that are available for custom modu
 | if_not | Runs a CCS command line if condition DOES NOT satisfy | if_not `<condition type>` `<value>` | `if_not target_entity :player say Not looking at player` |
 | send | Sends a message to the client player | send `<message>` | `send Hello World!` |
 | swap | Swaps item with offhand | swap | `swap` |
-| turn_to | Turns to nearest block or entity | turn_to `<what>` `<block/entity>` optional:`<on_finish>` | `turn_to nearest_entity :player`, `turn_to nearest_entity :player then input attack` |
+| turn_to | Turns to nearest block or entity | turn_to `<what>` `<block/entity>` optional:`<then>` | `turn_to nearest_entity :player`, `turn_to nearest_entity :player then input attack` |
 | loop_period | Loops slowly with a period | loop-period iterations:`<N>` period:`<N>` `<CCS args...>` | `loop_period 10 50 send Hello World!` |
 
 
