@@ -9,81 +9,6 @@ Not enough modules? Your wonderful ideas aren't getting accepted? Want private f
 ## Welcome to CCS
 A fast and __easy__ way to make modules using simple script commands!
 
-```yml
-Default Supported:
-- exit
-- print
-- throw
-- execute 
-- loop
-
-Module Management:
-- module create
-- module enable
-- module disable
-- description
-
-In-game Interactions:
-- switch
-- swap
-- wait
-- send
-- input forward
-- input backward
-- input strafe_left
-- input strafe_right
-- input sneak
-- input attack
-- input use
-- input jump
-- input lock_cursor
-- input unlock_cursor
-- turn_to nearest_entity
-- turn_to nearest_block
-- loop_period
-
-Events Registration:
-- on left_click
-- on right_click 
-- on middle_click
-- on left_release
-- on right_release
-- on middle_release
-- on break_block
-- on place_block
-- on interact_block
-- on punch_block
-- on tick
-- on item_use
-- on item_consume
-- on totem_pop
-- on death
-- on damage
-- on module_enable
-- on module_disable
-- on move_pos
-- on move_look
-- on key_press
-- on key_release
-
-If Conditions:
-- if inventory_has
-- if hotbar_has
-- if target_block
-- if target_entity
-- if holding
-- if off_holding
-- if entity_in_range
-- if block_in_range
-- if input_active
-- if attack_progress
-- if armor
-- if health
-- if pos_x
-- if pos_y
-- if pos_z
-```
-
 
 
 ## CCS Command Arguments
@@ -138,7 +63,7 @@ Below is a table of current CCS command lines that are available for custom modu
 
 
 
-## CCS If Conditions
+## If Conditions
 CCS's `if` conditions are a bit tricky, so I will dedicate an entire section talking about them.
 
 | Condition types | Why they are special | Examples |
@@ -147,6 +72,14 @@ CCS's `if` conditions are a bit tricky, so I will dedicate an entire section tal
 | `entity_in_range`, `block_in_range` | Takes in 2 arguments, `<entity/block>` and `<N>`. For type and range in radius. | `if entity_in_range :creeper 5 send Creeper warning!`, `if block_in_range #diamond_ore 16 send Diamonds nearby!` |
 | `input_active` | Takes in an `<input>` argument instead | `on tick if input active use send You are right clicking!` |
 | ...the rest... | The rest just takes in a `<item/block/entity>` argument, as normal | ...as seen from examples in the previous tables... |
+
+
+## "Then" chains
+As a recent addition to the script, then chains get pretty tricky to understand since they only work on some commands. Then chains can only be applied when the command does not already accept `<CCS args...>` at the end and only has a few arguments.
+
+Commands that support then chains:
+- 
+
 
 
 
@@ -277,6 +210,85 @@ on tick if holding :end_crystal if target_entity :end_crystal input forward
 
 on tick if holding :end_crystal if target_entity :end_crystal input attack
 ```
+
+
+Here are all CCS command starters to get you started.
+
+```yml
+Default Supported:
+- exit
+- print
+- throw
+- execute 
+- loop
+
+Module Management:
+- module create
+- module enable
+- module disable
+- description
+
+In-game Interactions:
+- switch
+- swap
+- wait
+- send
+- input forward
+- input backward
+- input strafe_left
+- input strafe_right
+- input sneak
+- input attack
+- input use
+- input jump
+- input lock_cursor
+- input unlock_cursor
+- turn_to nearest_entity
+- turn_to nearest_block
+- loop_period
+
+Events Registration:
+- on left_click
+- on right_click 
+- on middle_click
+- on left_release
+- on right_release
+- on middle_release
+- on break_block
+- on place_block
+- on interact_block
+- on punch_block
+- on tick
+- on item_use
+- on item_consume
+- on totem_pop
+- on death
+- on damage
+- on module_enable
+- on module_disable
+- on move_pos
+- on move_look
+- on key_press
+- on key_release
+
+If Conditions:
+- if inventory_has
+- if hotbar_has
+- if target_block
+- if target_entity
+- if holding
+- if off_holding
+- if entity_in_range
+- if block_in_range
+- if input_active
+- if attack_progress
+- if armor
+- if health
+- if pos_x
+- if pos_y
+- if pos_z
+```
+
 
 
 
