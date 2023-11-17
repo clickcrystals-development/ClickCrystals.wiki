@@ -4,6 +4,9 @@ aka ClickScript or CCS- a fast and easy way to create modules from simple swappi
 
 Not enough modules? Your wonderful ideas aren't getting accepted? Want private features but don't know how to code? No worries, make your own modules with ClickCrystalsScripts (CCS)!
 
+### Bro, what is all this.
+Too many words here? DW! Take my simplified course on my GitHub Page (https://itzispyder.github.io/clickscript)
+
 
 
 ## Welcome to CCS
