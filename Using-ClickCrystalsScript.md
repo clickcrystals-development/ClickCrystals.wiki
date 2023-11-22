@@ -101,7 +101,6 @@ Commands that support then chains:
 - wait
 - wait_random
 - on
-- 
 
 Commands that you might think support then chains but directly executes commands instead:
 - loop
