@@ -23,14 +23,17 @@ CCS Command Lines have a variety of commands with their own specific arguments. 
 | `<N>` | A number | Decimal or whole number depending on the command line | 
 | `<item>`, `<block>`, `<entity>` | An item, `:` means direct name, `#` means name contains | `#sword`, `#totem`, `:totem_of_undying`, `#glass`, etc. |
 | `<message>` | A string | Any string/text |
-| `<input>` | User input type | `attack`, `use`, `forward`, `backward`, `strafe_left`, `strafe_right`, `sneak`, `jump`, `lock_cursor`, `unlock_cursor` |
-| `<event>` | Event listener type | `left_click`, `right_click`, `middle_click`, `left_release`, `right_release`, `middle_release`, `break_block`, `place_block`, `interact_block`, `punch_block`, `tick`, `item_use`, `item_consume`, `totem_pop`, `module_enable`, `module_disable`, `move_pos`, `move_look`, `key_press`, `key_release`, `damage`, `death` |
+| `<input>` | User input type | `attack`, `use`, `forward`, `backward`, `strafe_left`, `strafe_right`, `sneak`, `jump`, `lock_cursor`, `unlock_cursor`, `left`, `right`, `middle`, `inventory` |
+| `<event>` | Event listener type | `left_click`, `right_click`, `middle_click`, `left_release`, `right_release`, `middle_release`, `break_block`, `place_block`, `interact_block`, `punch_block`, `tick`, `item_use`, `item_consume`, `totem_pop`, `module_enable`, `module_disable`, `move_pos`, `move_look`, `key_press`, `key_release`, `damage`, `death`, `game_join`, `game_leave` |
 | `<condition type>` | Conditions for blocks and items | `inventory_has`, `hotbar_has`, `target_block`, `target_entity`, `holding`, `block_in_range`, `entity_in_range`, `off_holding`, `input_active`, `attack_progress`, `armor`, `health`, `pos_x`, `pos_y`, `pos_z` |
 | module: `<action>` | Module action | `create`, `enable`, `disable` |
 | module: `<name>` | A module ID, spaces should be `-` instead, all lowercase letters | `custom-module`, `new-module`, etc. |
 | turn_to: `<what>` | A type of target | `nearest_entity`, `nearest_block` |
 | turn_to: `<then>` | Executes a CCS command line when the camera rotation finishes | `then <CCS args...>` |
 | `<eval>` | Compares for `if` command | `>N`, `>=N`, `<N`, `<=N`, `==N`, `!=N` |
+| drop: `<action>` | How to drop the hotbar item | `one`, `all` |
+| config: `<action>` | For the ClickCrystals config | `save`, `reload` |
+
 
 **NOTICE: For `eval` argument DO NOT have a space between the operator and N !!!**
 <br>
@@ -54,15 +57,19 @@ Below is a table of current CCS command lines that are available for custom modu
 | description | Sets custom module's description | description `<message>` | `description This is my first module!` |
 | on | Registers an event listener. The `key_press` and `key_release` events are the only exceptions where it takes in a 2nd argument for key value. | on `<event>` `<CCS args...>`, on `keypress` `<key>` | `on right_click if holding :diamond send This diamond is shiny!`, `on key_press e send You pressed e` |
 | switch | Searches for an item in your hotbar | switch `<item>` | `switch :end_crystal`, `switch #sword` |
+| gui_switch | Searches for an item in your inventory then hovers over it | gui_switch `<item>` | `gui_switch #totem` |
 | say | Says or executes a command in chat | say `<message>` | `say Hello everyone`, `say /give @s diamond 64` |
 | input | Simulates a user input | input `<input>` | `input attack`, `input use`, `input forward`, `input strafe_left` |
 | wait | Waits for N seconds before running a CCS command line | wait `<N>` `<CCS args...>` | `wait 0.5`, `wait 3.7`, `wait 1` |
+| wait_random | Waits random for N1 to N2 seconds before running a CCS command line | wait_random `<N1>` `<N2>` `<CCS args...>` | `wait_random 0.0 0.5 input attack` |
 | if | Runs a CCS command line if condition satisfies | if `<condition type>` `<value>` | `if holding :diamond say Got a diamond`, `if target_block #glass say Glass` |
 | if_not | Runs a CCS command line if condition DOES NOT satisfy | if_not `<condition type>` `<value>` | `if_not target_entity :player say Not looking at player` |
 | send | Sends a message to the client player | send `<message>` | `send Hello World!` |
 | swap | Swaps item with offhand | swap | `swap` |
 | turn_to | Turns to nearest block or entity | turn_to `<what>` `<block/entity>` optional:`<then>` | `turn_to nearest_entity :player`, `turn_to nearest_entity :player then input attack` |
-| loop_period | Loops slowly with a period | loop-period iterations:`<N>` period:`<N>` `<CCS args...>` | `loop_period 10 50 send Hello World!` |
+| loop_period | Loops slowly with a period | loop-period iterations:`<N>` period:`<N>` `<CCS args...>` | `loop_period 10 0.5 send Hello World!` |
+| drop | Drops your selected item | drop `<action>` | `drop one`, `drop all` |
+| config | Manages config | config `<action>` | `config save`, `config reload` |
 
 
 
@@ -74,6 +81,7 @@ CCS's `if` conditions are a bit tricky, so I will dedicate an entire section tal
 | `attack_progress`, `armor`, `health`, `pos_x`, `pos_y`, `pos_z` | Takes in `<eval>` argument | `if health <=5 send Low health!`, `if armor ==20 send Full armor!`, `turn_to nearest_entity :player then if target_entity :player if attack_progress >=0.9 input attack` |
 | `entity_in_range`, `block_in_range` | Takes in 2 arguments, `<entity/block>` and `<N>`. For type and range in radius. | `if entity_in_range :creeper 5 send Creeper warning!`, `if block_in_range #diamond_ore 16 send Diamonds nearby!` |
 | `input_active` | Takes in an `<input>` argument instead | `on tick if input active use send You are right clicking!` |
+| `module_enabled` | Takes in a module ID (all lowercase, spaces replaced with `-`) | `if module_enabled anchor-switch send Hello World!` |
 | ...the rest... | The rest just takes in a `<item/block/entity>` argument, as normal | ...as seen from examples in the previous tables... |
 
 
@@ -85,14 +93,17 @@ Commands that support then chains:
 - input
 - module
 - switch
+- gui_switch
 - swap
 - turn_to
-
-Commands that you might think support then chains but directly executes commands instead:
 - if
 - if_not
 - wait
+- wait_random
 - on
+- 
+
+Commands that you might think support then chains but directly executes commands instead:
 - loop
 - loop_period
 
@@ -261,11 +272,17 @@ Module Management:
 - module enable
 - module disable
 - description
+- config save
+- config reload
 
 In-game Interactions:
 - switch
+- gui_switch
+- drop one
+- drop all
 - swap
 - wait
+- wait_random
 - send
 - input forward
 - input backward
@@ -277,6 +294,10 @@ In-game Interactions:
 - input jump
 - input lock_cursor
 - input unlock_cursor
+- input left
+- input right
+- input middle
+- input inventory
 - turn_to nearest_entity
 - turn_to nearest_block
 - loop_period
@@ -304,6 +325,8 @@ Events Registration:
 - on move_look
 - on key_press
 - on key_release
+- on game_join
+- on game_leave
 
 If Conditions:
 - if inventory_has
@@ -321,6 +344,7 @@ If Conditions:
 - if pos_x
 - if pos_y
 - if pos_z
+- if module_enabled
 ```
 
 
