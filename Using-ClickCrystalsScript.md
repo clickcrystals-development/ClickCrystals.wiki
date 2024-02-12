@@ -5,7 +5,7 @@ aka ClickScript or CCS- a fast and easy way to create modules from simple swappi
 Not enough modules? Your wonderful ideas aren't getting accepted? Want private features but don't know how to code? No worries, make your own modules with ClickCrystalsScripts (CCS)!
 
 ### Bro, what is all this.
-Too many words here? DW! Take my simplified course on my GitHub Page (https://itzispyder.github.io/clickscript)
+Too many words here? DW! Take my simplified course on my GitHub Page (https://clickcrystals.xyz/scripting/docs)
 
 
 
@@ -191,6 +191,13 @@ All CCS script files (`.ccs` in `.minecraft/ClickCrystalsClient/scripts/xxx.ccs`
 ```
 
 Do note that upon reloading CCS scripts, all custom CCS modules will disable. CCS modules save to the same config that other modules do.
+To avoid this, there is a new command
+
+```
+,reload
+```
+
+that reloads the entire ClickCrystals Client. This would reload all scripts along with the client, and turn back on the modules that were disabled before.
 
 
 ## Our Examples
