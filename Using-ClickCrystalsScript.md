@@ -126,6 +126,22 @@ description Legit auto totem
 on totem_pop if hotbar_has #totem switch #totem wait 0.05 swap then switch back
 ```
 
+In recent updates, then chains have been replaced by grouping with brackets. Players can now rewrite the script above into something that's more appealing to the eye:
+
+```
+def module legit-auto-totem
+def desc "Legit auto totem"
+
+on totem_pop {
+   if hotbar_has #totem {
+      switch #totem
+      wait 0.05 {
+         swap
+         switch back
+      }
+   }
+}
+```
 
 ## Creating Modules Using CCS
 
@@ -146,7 +162,7 @@ Error found in ClickScript command execution:
     execution-details:
     -name: 'this'
     -command: 'this is NOT a command'
-    -location: [line 7 at '.minecraft/ClickCrystalsClient/scripts/test_script.ccs']
+    -location: [at '.minecraft/ClickCrystalsClient/scripts/test_script.ccs']
 ```
 
 
@@ -154,8 +170,8 @@ Error found in ClickScript command execution:
 All CCS modules should have a name declaration before anything. The next part, although optional is to give the module a description as well.
 
 ```
-module create foo
-description Foo's description
+def module foo
+def desc "Foo's description"
 ```
 
 ### CCS Comments
@@ -163,8 +179,8 @@ CCS comments are similar to that of Java, just use double slashes like so: `//`
 
 ```
 // module declaration
-module create foo
-description Foo's description
+def module foo
+def desc "Foo's description"
 
 // module contents...
 ```
@@ -174,8 +190,8 @@ After creating the module's name and description, that's it! All you gotta do no
 
 ```
 // module declaration
-module create foo
-description Foo's description
+def module foo
+def desc "Foo's description"
 
 // module contents...
 on right_click if holding :diamond say /give @s diamond
@@ -203,65 +219,47 @@ that reloads the entire ClickCrystals Client. This would reload all scripts alon
 ## Our Examples
 
 ```
-module create silk-touch
-description Makes any tool silk touch - "I_Got_You_Dead"
+def module silk-touch
+def desc "Makes any tool silk touch - I_Got_You_Dead"
 
-on tick say I just made my tool silk touch, this is not possible and I will now crash my game.
-on tick module disable silk-touch
-on tick exit -1
+on module_enable {
+   say "I just made my tool silk touch, this is not possible and I will now crash my game."
+   module disable silk-touch
+   exit -1
+}
 ```
 
 ```
-module create potion-switch
-description Right click your sword to throw a potion
+def module potion-switch
+def desc "Right click your sword to throw a potion"
 
-on right_click if holding #sword wait 0.05 if_not holding #sword switch #sword
-on right_click if holding #sword switch #splash_potion
+on right_click if playing if holding #sword {
+   switch #splash_potion
+   wait 0.05 !if holding #sword {
+      switch #sword
+   }
+}
 ```
 
 ```
-// module declaration
-module create legit-auto-totem
-description Swaps to a totem in the hotbar and then to the offhand when a totem is popped
+def module command-macros
+def desc "All kinds of command macros, add more in the script file!"
 
-// module contents
-on totem_pop switch #totem
-on totem_pop wait 0.05 if holding #totem swap
+on key_press j if playing say /spawn
+on key_press k if playing say /home home
+on key_press l if playing say /dupe
 ```
 
 ```
-module create command-macros
-description All kinds of command macros, add more in the script file!
+def module right-click-aim
+def desc "Real not hax"
 
-on key_press j say /spawn
-on key_press k say /home home
-on key_press l say /dupe
+on right_click if playing {
+   if holding #sword {
+      turn_to nearest_entity :player then if attack_progress >=0.9 input attack
+   }
+}
 ```
-
-```
-module create right-click-aim
-description Real not hax
-
-on right_click if holding #sword turn_to nearest_entity :player then if attack_progress >=0.9 input attack
-```
-
-```
-module create auto-crystal
-description When holding crystal, you would automatically turn to nearest obsidian and start crystalling
-
-on tick if holding :end_crystal if_not target_block :obsidian turn_to nearest_block :obsidian
-
-// previous explosion blasted you backwards
-on tick if holding :end_crystal if target_block :obsidian input forward
-
-on tick if holding :end_crystal if target_block :obsidian input use
-
-// prevent the next explosion from blasting you too far away
-on tick if holding :end_crystal if target_entity :end_crystal input forward
-
-on tick if holding :end_crystal if target_entity :end_crystal input attack
-```
-
 
 Here are all CCS command starters to get you started.
 
