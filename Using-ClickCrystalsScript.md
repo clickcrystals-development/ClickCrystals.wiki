@@ -1,4 +1,4 @@
-# Introduction<a id="docs-internal-guid-89cf1469-7fff-363a-f466-5d5242366ead"></a>
+# Introduction<a id="docs-internal-guid-72140a4b-7fff-db38-2b6e-ca559f0a3a7d"></a>
 
 _ClickCrystalsScript (or CCS) is a custom scripting language used to create modules, macros, auto farms, hotkey binds, and much more through the mod ClickCrystals._
 
@@ -20,7 +20,7 @@ _This documentation is written for versions of ClickCrystals_ **_1.2.6_** _or ab
 
 _Before you continue, it is_ **_strongly_** _recommended you click on “Show document outline” on the side to help you see the overview\._
 
-__![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfYYe8Ojk9qlDWXCemmiI_S6vGCBscjUZw-2XrWoSIPwZshqNpKMvA_C8QbwBr8XwfDcX1sXAd1GumVy8U5tjHub3_udhYylKuYg4h0pPNPZur_Olt3o27Aa3_8CU36GTvZ0zjYKHJhlnHow9x_yIxBmtJg?key=D-SOnlrC83TNFlN_GcIXaQ)__
+__![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeyAbDQQuIqUo-3gQEnlUwF-B1B8bKrIWcicx_FBkU3qALvP5LONqVhkViifaaT0LbwDd9_Wy29mcfQWZOl-jCx8OU8ytDs-gntnjABxuuqYujUMmkgFHtoU7Up01PVI65lqDbcpRdgl6sfisDCf1jWf2q6?key=D-SOnlrC83TNFlN_GcIXaQ)__
 
 
 ## More Information
@@ -47,14 +47,14 @@ If you are a developer and would rather build the jar yourself, ClickCrystals is
 
 When in-game, you can press on the apostrophe key on your keyboard. The key should look like this: **‘** .  Another name for the apostrophe is called _the single quote_**_._** 
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdgKbUqrz9mIJWZ_WPWLUCWCmYFAlxHZegrSBNKiP7dd-ZKdNlxEDhZNskqZeatThIW4GwWmRpj4j_KNqcmCaopQtwvuP-E4TWGgNlGDuoAPVphB-nMJGU8UY1T-osCLCb0Tyfic_VVNSvebx5k07E1zwyW?key=D-SOnlrC83TNFlN_GcIXaQ)
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdMeGrAys0adhq2yPzEp78Rs4-icfFZhqt6xtBvP3TrOo7uH68VX5IQmYG28o8zLKQV29U2tp_xGk1kSywti476nLugTlnrHIg44mtSuFML_A5_r_meihH7BuydMmcwz0leiJ6VoM5YnWJ2hV2eAd8QGA6H?key=D-SOnlrC83TNFlN_GcIXaQ)
 
 
 ## Navigating GUI
 
 Once the home page has opened, you can either search up modules from the search bar or Browse the client options. For the sake of this tutorial, we will be checking out the “Browse Modules” option.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXe4p3vyINBArF_vJlpq_GVx3VUK_kTqRJ9gpVwiNCsLbq05aCiH7Tn3Tt7BbwMkrwBTRdKgPLaKFCDVzWr34p2jn0N34IFhhi68o_jp4mIULZT8r4kzvr3BI1C_Q9JMVCVEgCq2Ca5kkHDCUJs1ta4wW59n?key=D-SOnlrC83TNFlN_GcIXaQ)
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdOMCJ6RCx9hhKEFQdHFJkUBaFd-uhM4pBZOmn2rkWzRheoRCuzvndEN-l6GhNw98trTkvKUZRaQlj74W9gBJbbldIkPSv_gp8IWKxdRxoA70COeDGxhXK2A0T8CWaThDMCLX1Jc240j2A1uu9oL0Io9deQ?key=D-SOnlrC83TNFlN_GcIXaQ)
 
 ***
 
@@ -63,13 +63,13 @@ Once the home page has opened, you can either search up modules from the search 
 
 When ClickCrystals first launches, it would create a folder named **.clickcrystals** inside of your **.minecraft** folder.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfkttaftf5HWY2OYpC6OGZZ42q0m51o-DNLmczg04zmzprXcbFBTa16I8uER3XeYBqgD0mmKrwPN_mMTPVeZ2wqiRzrJ0W1vc-sTR3ODGOdDR5YsohDHCB68eWtAJSuFNIEdjDcT9sZLPsDMkYCApvapjq8?key=D-SOnlrC83TNFlN_GcIXaQ)![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcrSQz3xX0SEfZ8BbRFK5AjJMFusfQmEey1VCVSYImae3qbFskkdZsEskNLxtX-5DewDN5bmC7jOtvuavKNSnM10B6KdpByixM5-qHuAdidoD3JDpMN43QIn2zuUFLxVClTt2lrt_eXl6VbEJPEHIRdNWpa?key=D-SOnlrC83TNFlN_GcIXaQ)
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXemOmm1KsqVeAhaUzwCjhgSgTGLic_zGUjf9qfUqnqo0uIEMdFeCiFJWl8vOWrVaZ1E2I_Zi8jV6sATA-SeSWgUJn10vLJQRdcPOOszAWVxT4tozefZsdQfCVXSf29MB-qzAFfuakpDx7TLlID1X_IZGGMM?key=D-SOnlrC83TNFlN_GcIXaQ)![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdt9f8MTX5UcGekYCwsYI0-8XujD7vIN3rAzs3tXxx2a7eI5OWdcdzy_fuansuBr1KvS3fN3ioPRPDMdCWUqR0jOKFZ6uhf9treoeDDiTolXyRRu4iVqwm1qL8UOpaWvIVT4qJQ063kDEWE8aHpQi0N51YM?key=D-SOnlrC83TNFlN_GcIXaQ)
 
 To access your **.minecraft** folder, press **Win+R** and type the following. A folder should pop up and in it select **.minecraft**. Inside of that folder you should see another one at the top named **.clickcrystals.**
 
 There are a few key components in your **.clickcrystals** folder. These include your config, clickcrystals log, profile data, profiles folder, and scripts folder. This wiki will be covering the **scripts folder** located in **.minecraft/.clickcrystals/scripts**.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdeDCwEimxK13N9sL99TNb9XirpXBIvb2K8rMyo-DrZrHtZbMcdDRSzLR3Op31LS8lbq-vB7tgLHj8_k5z9pdPTwKFuSpX-wU_MJs96_Ec5NA6UJ5aKqqO0AwPWRGRSTbOFTodGCHRjdpShd0R7E3gtYD6f?key=D-SOnlrC83TNFlN_GcIXaQ)
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXehnJRpFUZI6czyVrzhfAUaG54fTFwe1LufD4iV_byCv6VGpFU1eyK-rjg0YW7ohszRjsup3OtfwFi9mPEITnnWE_mzjEfQ-UZOJDbYdIIMCHQzewYTx6XmN-BIqb-VATGTmcHRsyvKr1P6oOPvtLlLfMff?key=D-SOnlrC83TNFlN_GcIXaQ)
 
 
 ## Navigating With VSCode
@@ -81,22 +81,22 @@ VSCode provides a fast and easier way to navigate your folders and files. The au
 
 To use VSCode, you must first open a folder locally. To do this type the command **,folder** in chat. Remember that the default command prefix bind is set to **comma**.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXe3cpa9UyxDAEhI4rfZuPe8tx1nlsvob7sya5aP5XBZm53YUEnyMudsNDySojnlC-ROTfFuvJz3YVrFgWfjpBKX_khIdGXaRSk5COM0w5pgn0ln-JpLpz2ZrVE5rAFVW0gX7GC2v6a2tO8NXwCtvGoEbcZx?key=D-SOnlrC83TNFlN_GcIXaQ)
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcq1X6MI-2k4Y1nhsJOVi3rDUxQojde_bsphO1B3-I6Ow6wB7c74fkXZB2KwD633SUWRAET4hfXYhNdpGLJEywbPLegExIgSETLR0vh-wMeVFYDnfZ9NqccE7LEsdusclpk7-XbWi-Msuw0P1J_wCz69nlB?key=D-SOnlrC83TNFlN_GcIXaQ)
 
 You can then open this folder to VSCode by clicking on the “Open Folder” button and then selecting the **.clickcrystals** folder.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeaeRdci3BDvM6H9Ksb36Ya5i2J9tbKk-lWK0BOTD091Ur6LwZbS5siauxwjl8rI7oqxIIZkTGHLmaE0NU-li4MkmLuQsV076Fz3sKzZ9486ZQA7ZG4T_1JIRs9lFGMMBHDK1xlJDBbZmzDRrWwkmlvXhXu?key=D-SOnlrC83TNFlN_GcIXaQ)
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdSEGBkROkT182oaNYhCKlX42YBWyy5FSc0fyxmrOGuqNeVynmcH0InJt_AToxLyffpJMpWCsM2fFuyI9JPnQJm4G-03LhuwLnNb_lW3xekQ8Olhd6FFe3K7M4hlZGDtINkJ8ymdevWWIhUrZOZo9TBO8ek?key=D-SOnlrC83TNFlN_GcIXaQ)
 
 
 ## Creating Script Files
 
 Now that you have everything set up in VSCode, you can start creating your script files. To do this click on the “New File” icon at the top of the navigation bar.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXettQ_BUL9c_h5lxsTz0roDJ85oT4kzjqixin-BBEGmzbhDf1e0Weav4wa33qgunXBEa-8aQYIvJh4yyia5EHCbw3YEQQXJrkNSa9G7I-wcohg0EsyMdWmZkCK1QrXybvPveukHP7ff5C0mHS7PDaB5Btev?key=D-SOnlrC83TNFlN_GcIXaQ)
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXd3azMXoMHqMVeQ7edX2XNvBZwq5wlVCaOgwwfUokh-Opr0qOv__0wq43wdsyBj7R_7EfzRIel7CVdQgaxS8ST6UKXRKTeqEsDMCZObpU_zydglN3tsVKLA25Eb8gcpwDxqQy9_a6EHDSJryDbs0QaOFazZ?key=D-SOnlrC83TNFlN_GcIXaQ)
 
 Name the file whatever you want, but the convention is to have all lowercase with hyphens instead of spaces or underscores. The file name extension, however, remains as **.ccs** at all times.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcf0E3AzVweDxYhGuRa_vv4h9qk876oFZm6hdtK1GkhstRS1NYdG7JMPAIzgR6F2N0-FmhnpAuVSWIm5tJBHLMbhnxOxlhIrlwmfgGs_8XWM9xBOqrooDH9JZp7J_xV9YSG4inu8fFe6_7dcBjpogPuLXCf?key=D-SOnlrC83TNFlN_GcIXaQ)
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeNfxdcasY5cijcVQTbGIPnvBh4sPM-7gqyCN1K7QYmy9P0UfDjdmzN1uBgNJZ_ru1SAIUvcWFs0kws5L4m2MlIrEREqHpetJBZA2ucqm2b5ZPHTJpFROxqrKAM4SkO-JxVwErlVW4ECOIFNZ0EAgdBc7j0?key=D-SOnlrC83TNFlN_GcIXaQ)
 
 Once the file has been created, a preview would open to the right. Now you can start scripting! Remember to **Ctrl+S** to save any changes.
 
@@ -187,10 +187,10 @@ _A script line is a singular script command. This could sometimes be chained usi
 |                                                                                                                                                                                                                                            |                                                                                                                                                                                                                                             |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **A Script Line**                                                                                                                                                                                                                          | **A Script Block**                                                                                                                                                                                                                          |
-| ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXedK1cGUKALXjO23l1LYkZq3Q1jUav3cRxcKhqGTiY-HSfkGErKO9JcK3mfDNrlR_Wl-k_JjKLmJvD5x9_vWhZySK5USgXbOv3PTYKPrIJxiGWvXwq13Fuzngo8E-ggfVTgtdbN617LID3IFtmC-ewaq6A?key=D-SOnlrC83TNFlN_GcIXaQ) | ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdub05qssZ2eeiE3FZ81Ok1AsmlysQz5vyTWnHhOnVeZp5Gv77Dt1oukU9YU7tCKWPFjnZz9W2keuiirhGFj34cEK4256nljC_FoNMtnUksmPvI6vJ1OaEtRFb7z6g0hyO3TulpWnpa623FMuDQaE40aJwE?key=D-SOnlrC83TNFlN_GcIXaQ) |
+| ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdX3SRSjqPfX6Pv3baR3o31MYPzfDtYhTaxCyLPAOFCCHNMqhOVQrEFx-BhspOlOXwMLdSttIxX8_8iXtF_H97jdZAEGwVq2rQ66JlyeChzfYIqjIVd3_3FzGDLPzMpHhSnpC3i-RW56dTzbj6eyZuejxU?key=D-SOnlrC83TNFlN_GcIXaQ) | ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXefbGV2VxqqkIyckbX8q4EO6fgSya6bLWsmZLIYEobCdilfqSJ5mYAAQVRtOocc9rphCHolPBJ4XZ4ZeqqcitPIf85ZHqltEYnoxmSjQtaczaUKwkkZ6bd9FT8jFrsZQg6iQUMdoUKzyAnSufZIuPO1SAL1?key=D-SOnlrC83TNFlN_GcIXaQ) |
 
 
-## Declaring a Custom Module![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcKuHCbEVoPDn6fNMaGa9xGUXpMlNszQ1SHuJ-QPpiUqIT0uCtGfv4QbC7j7HgHAmFHtFg3M-2hbsCpJUA1TgGHa6iWaZK3Yg79KaxtUMfltDoXTEUXOdOBAPHffo6K61s4ozt8EpVykc62GIVQ3j-Qn9gI?key=D-SOnlrC83TNFlN_GcIXaQ)
+## Declaring a Custom Module![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfh9bid0C0MuXLlM2FgnBaq42x9966fXjpeN36ZnL7F_gAfeY0n2XmhRhs68kWz2Znn3vZuXrGGabvzD3Nveq3Xje7OTWzwqpXDTj7w5Br-jQ1R5W_olrmBPE2Z8eZ89At-0iEzft-kLpS_Dwgv66XxAzDF?key=D-SOnlrC83TNFlN_GcIXaQ)
 
 _All custom modules have a module id and a description to start off with. A module id is a singular lower-case string with hyphens instead of spaces. A description is surrounded by quotations. Both of these elements can be declared using the “_[_define_](https://docs.google.com/document/d/1S6KsBGq7zUvMBJRfUI_S0BDn9SPHDZ_zN5tIXILWE6k/edit#heading=h.ltce9uul4i0b)_” command._
 
@@ -237,6 +237,8 @@ _Registers an event listener._
 | punch\_block    | on punch\_block ..              | on punch\_block { if target\_block :dirt { send "Hello World!"; } }    | pre                           |
 | interact\_block | on interact\_block ..           | on interact\_block { if target\_block :dirt { send "Hello World!"; } } | pre                           |
 | tick            | on tick ..                      | on tick { send "Hello World!"; }                                       | pre (>=1.2.7), post (<=1.2.6) |
+| pre\_tick       | on pre\_tick ..                 | on pre\_tick { send “Hello World!”; }                                  | pre                           |
+| post\_tick      | on post\_tick ..                | on post\_tick { send “Hello World!”; }                                 | post                          |
 | item\_use       | on item\_use ..                 | on item\_use { send "Hello World!"; }                                  | pre                           |
 | item\_consume   | on item\_consume                | on item\_consume { send "Hello World!"; }                              | pre                           |
 | totem\_pop      | on totem\_pop ..                | on totem\_pop { send "Hello World!"; }                                 | post                          |
@@ -262,48 +264,49 @@ _Evaluates an if statement._
 
 #### All Conditions & Examples
 
-|                         |                                                                                                                                              |                                                                 |
-| ----------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- |
-| **Name**                | **Usage**                                                                                                                                    | **Example**                                                     |
-| holding                 | if holding \*\*ID ..                                                                                                                         | if holding :diamond { send "Hello World!"; }                    |
-| off\_holding            | if off\_holding \*\*ID ..                                                                                                                    | if off\_holding :diamond { send "Hello World!"; }               |
-| inventory\_has          | if inventory\_has \*\*ID ..                                                                                                                  | if inventory\_has :diamond { send "Hello World!"; }             |
-| hotbar\_has             | if hotbar\_has \*\*ID ..                                                                                                                     | if hotbar\_has :diamond { send "Hello World!"; }                |
-| target\_block           | if target\_block \*\*ID ..                                                                                                                   | if target\_block :diamond\_block { send "Hello World!"; }       |
-| target\_entity          | if target\_entity \*\*ID ..                                                                                                                  | if target\_entity :creeper { send "Hello World!"; }             |
-| targeting\_entity       | if targeting\_entity ..                                                                                                                      | if targeting\_entity { send "Hello World!"; }                   |
-| targeting\_block        | if targeting\_block ..                                                                                                                       | if targeting\_block { send "Hello World!"; }                    |
-| input\_active           | if input\_active \*\*[input](https://docs.google.com/document/d/1S6KsBGq7zUvMBJRfUI_S0BDn9SPHDZ_zN5tIXILWE6k/edit#heading=h.mepejugzm16c) .. | if input\_active attack { send "Hello World!"; }                |
-| block\_in\_range        | if block\_in\_range \*\*ID \*\*N ..                                                                                                          | if block\_in\_range #diamond\_ore 16.0 { send "Hello World!"; } |
-| entity\_in\_range       | if entity\_in\_range \*\*ID \*\*N ..                                                                                                         | if entity\_in\_range :zombie 16.0 { send "Hello World!"; }      |
-| attack\_progress        | if attack\_progress \*\*+N ..                                                                                                                | if attack\_progress >=0.9 { send "Hello World!"; }              |
-| health                  | if health \*\*+N ..                                                                                                                          | if health >=20.0 { send "Hello World!"; }                       |
-| armor                   | if armor \*\*+N ..                                                                                                                           | if armor >=20.0 { send "Hello World!"; }                        |
-| pos\_x                  | if pos\_x \*\*+N ..                                                                                                                          | if pos\_x >=20.0 { send "Hello World!"; }                       |
-| pos\_y                  | if pos\_y \*\*+N ..                                                                                                                          | if pos\_y >=20.0 { send "Hello World!"; }                       |
-| pos\_z                  | if pos\_z \*\*+N ..                                                                                                                          | if pos\_z >=20.0 { send "Hello World!"; }                       |
-| module\_enabled         | if module\_enabled \*\*a-module-id ..                                                                                                        | if module\_enabled armor-hud { send "Hello World!"; }           |
-| module\_disabled        | if module\_disabled \*\*a-module-id ..                                                                                                       | if module\_disabled armor-hud { send "Hello World!"; }          |
-| block                   | if block \*\*N \*\*N \*\*N \*\*ID ..                                                                                                         | if block ^ ^ ^1 :diamond\_block { send "Hello World!"; }        |
-| dimension               | if dimension \*\*dimension\_name ..                                                                                                          | if dimension the\_nether { send "Hello World!"; }               |
-| effect\_duration        | if effect\_duration \*\*ID \*\*+N ..                                                                                                         | if effect\_duration :poison >=1 { send "Hello World!"; }        |
-| effect\_amplifier       | if effect\_amplifier \*\*ID \*\*+N ..                                                                                                        | if effect\_amplifier :poison >=1 { send "Hello World!"; }       |
-| in\_game                | if in\_game ..                                                                                                                               | if in\_game { send "I'm in the world, but I could be AFK."; }   |
-| playing                 | if playing ..                                                                                                                                | if playing { send "I'm in the world and not AFK."; }            |
-| chance\_of              | if chance\_of \*\*N ..                                                                                                                       | if chance\_of 50 { send "A 50/50 chance!"; }                    |
-| on\_ground              | If the reference entity is on ground                                                                                                         | if on\_ground { send "Hello World!"; }                          |
-| on\_fire                | If the reference entity is on fire                                                                                                           | if on\_fire { send "Hello World!"; }                            |
-| frozen                  | If the reference entity is frozen                                                                                                            | if frozen { send "Hello World!"; }                              |
-| has\_equipment          | If the reference entity has this item equipped                                                                                               | if has\_equipment #netherite { send "Hello World!"; }           |
-| blocking                | If the reference entity is blocking with a shield                                                                                            | if blocking { send "Hello World!"; }                            |
-| in\_singleplayer        | If the client is in singleplayer                                                                                                             | if in\_singleplayer { send "Hello World!"; }                    |
-| hurt\_time              | If the reference entity’s hurt time value is in this range                                                                                   | if hurt\_time >=1 { send "Hello World!"; }                      |
-| cursor\_item            | If the client’s cursor item matches this item (only works in inventory GUI)                                                                  | if cursor\_item #totem { send "Hello World!"; }                 |
-| moving                  | If the reference entity is moving                                                                                                            | if moving { send "Hello World!"; }                              |
-| colliding               | If the reference entity is colliding vertically or horizontally                                                                              | if colliding { send "Hello World!"; }                           |
-| colliding\_horizontally | If the reference entity is colliding horizontally                                                                                            | if colliding\_horizontally { send "Hello World!"; }             |
-| colliding\_vertically   | If the reference entity is colliding vertically (true if on ground)                                                                          | if colliding\_vertically { send "Hello World!"; }               |
-| reference\_entity       | If the script’s reference entity is a type of this entity                                                                                    | if reference\_entity :player,:skeleton { send "Hello World!"; } |
+|                         |                                                                                                                                              |                                                                                    |
+| ----------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| **Name**                | **Usage**                                                                                                                                    | **Example**                                                                        |
+| holding                 | if holding \*\*ID ..                                                                                                                         | if holding :diamond { send "Hello World!"; }                                       |
+| off\_holding            | if off\_holding \*\*ID ..                                                                                                                    | if off\_holding :diamond { send "Hello World!"; }                                  |
+| inventory\_has          | if inventory\_has \*\*ID ..                                                                                                                  | if inventory\_has :diamond { send "Hello World!"; }                                |
+| hotbar\_has             | if hotbar\_has \*\*ID ..                                                                                                                     | if hotbar\_has :diamond { send "Hello World!"; }                                   |
+| target\_block           | if target\_block \*\*ID ..                                                                                                                   | if target\_block :diamond\_block { send "Hello World!"; }                          |
+| target\_entity          | if target\_entity \*\*ID ..                                                                                                                  | if target\_entity :creeper { send "Hello World!"; }                                |
+| targeting\_entity       | if targeting\_entity ..                                                                                                                      | if targeting\_entity { send "Hello World!"; }                                      |
+| targeting\_block        | if targeting\_block ..                                                                                                                       | if targeting\_block { send "Hello World!"; }                                       |
+| input\_active           | if input\_active \*\*[input](https://docs.google.com/document/d/1S6KsBGq7zUvMBJRfUI_S0BDn9SPHDZ_zN5tIXILWE6k/edit#heading=h.mepejugzm16c) .. | if input\_active attack { send "Hello World!"; }                                   |
+| block\_in\_range        | if block\_in\_range \*\*ID \*\*N ..                                                                                                          | if block\_in\_range #diamond\_ore 16.0 { send "Hello World!"; }                    |
+| entity\_in\_range       | if entity\_in\_range \*\*ID \*\*N ..                                                                                                         | if entity\_in\_range :zombie 16.0 { send "Hello World!"; }                         |
+| attack\_progress        | if attack\_progress \*\*+N ..                                                                                                                | if attack\_progress >=0.9 { send "Hello World!"; }                                 |
+| health                  | if health \*\*+N ..                                                                                                                          | if health >=20.0 { send "Hello World!"; }                                          |
+| armor                   | if armor \*\*+N ..                                                                                                                           | if armor >=20.0 { send "Hello World!"; }                                           |
+| pos\_x                  | if pos\_x \*\*+N ..                                                                                                                          | if pos\_x >=20.0 { send "Hello World!"; }                                          |
+| pos\_y                  | if pos\_y \*\*+N ..                                                                                                                          | if pos\_y >=20.0 { send "Hello World!"; }                                          |
+| pos\_z                  | if pos\_z \*\*+N ..                                                                                                                          | if pos\_z >=20.0 { send "Hello World!"; }                                          |
+| module\_enabled         | if module\_enabled \*\*a-module-id ..                                                                                                        | if module\_enabled armor-hud { send "Hello World!"; }                              |
+| module\_disabled        | if module\_disabled \*\*a-module-id ..                                                                                                       | if module\_disabled armor-hud { send "Hello World!"; }                             |
+| block                   | if block \*\*N \*\*N \*\*N \*\*ID ..                                                                                                         | if block ^ ^ ^1 :diamond\_block { send "Hello World!"; }                           |
+| entity                  | if entity \*\*N \*\*N \*\*N \*\*ID ..                                                                                                        | as nearest\_entity :item if entity \~ \~ \~ :armor\_stand { send "Hello World!"; } |
+| dimension               | if dimension \*\*dimension\_name ..                                                                                                          | if dimension the\_nether { send "Hello World!"; }                                  |
+| effect\_duration        | if effect\_duration \*\*ID \*\*+N ..                                                                                                         | if effect\_duration :poison >=1 { send "Hello World!"; }                           |
+| effect\_amplifier       | if effect\_amplifier \*\*ID \*\*+N ..                                                                                                        | if effect\_amplifier :poison >=1 { send "Hello World!"; }                          |
+| in\_game                | if in\_game ..                                                                                                                               | if in\_game { send "I'm in the world, but I could be AFK."; }                      |
+| playing                 | if playing ..                                                                                                                                | if playing { send "I'm in the world and not AFK."; }                               |
+| chance\_of              | if chance\_of \*\*N ..                                                                                                                       | if chance\_of 50 { send "A 50/50 chance!"; }                                       |
+| on\_ground              | If the reference entity is on ground                                                                                                         | if on\_ground { send "Hello World!"; }                                             |
+| on\_fire                | If the reference entity is on fire                                                                                                           | if on\_fire { send "Hello World!"; }                                               |
+| frozen                  | If the reference entity is frozen                                                                                                            | if frozen { send "Hello World!"; }                                                 |
+| has\_equipment          | If the reference entity has this item equipped                                                                                               | if has\_equipment #netherite { send "Hello World!"; }                              |
+| blocking                | If the reference entity is blocking with a shield                                                                                            | if blocking { send "Hello World!"; }                                               |
+| in\_singleplayer        | If the client is in singleplayer                                                                                                             | if in\_singleplayer { send "Hello World!"; }                                       |
+| hurt\_time              | If the reference entity’s hurt time value is in this range                                                                                   | if hurt\_time >=1 { send "Hello World!"; }                                         |
+| cursor\_item            | If the client’s cursor item matches this item (only works in inventory GUI)                                                                  | if cursor\_item #totem { send "Hello World!"; }                                    |
+| moving                  | If the reference entity is moving                                                                                                            | if moving { send "Hello World!"; }                                                 |
+| colliding               | If the reference entity is colliding vertically or horizontally                                                                              | if colliding { send "Hello World!"; }                                              |
+| colliding\_horizontally | If the reference entity is colliding horizontally                                                                                            | if colliding\_horizontally { send "Hello World!"; }                                |
+| colliding\_vertically   | If the reference entity is colliding vertically (true if on ground)                                                                          | if colliding\_vertically { send "Hello World!"; }                                  |
+| reference\_entity       | If the script’s reference entity is a type of this entity                                                                                    | if reference\_entity :player,:skeleton { send "Hello World!"; }                    |
 
 
 #### All Conditions & Meanings
@@ -331,6 +334,7 @@ _Evaluates an if statement._
 | module\_enabled         | If the client has this module enabled                                                                                                              |
 | module\_disabled        | If the client has this module disabled                                                                                                             |
 | block                   | If the client world has this block at this x, y, z coordinates or reference entity’s relative \~ \~ \~ coordinates                                 |
+| entity                  | If the client world has this entity at this x, y, z coordinates or reference entity’s relative \~ \~ \~ coordinates                                |
 | dimension               | If the player is in this dimension (overworld, the\_nether, the\_end)                                                                              |
 | effect\_duration        | If the reference entity has this effect with duration in this range                                                                                |
 | effect\_amplifier       | If the reference entity has this effect with amplifier in this range                                                                               |
@@ -382,6 +386,7 @@ _Loops a script block or line until a condition is not met._
 | module\_enabled         | while \*\*N module\_enabled \*\*a-module-id ..                              | while 0.05 module\_enabled armor-hud { send "Hello World!"; }           |
 | module\_disabled        | while \*\*N module\_disabled \*\*a-module-id ..                             | while 0.05 module\_disabled armor-hud { send "Hello World!"; }          |
 | block                   | while \*\*N block \*\*N \*\*N \*\*N \*\*ID ..                               | while 0.05 block ^ ^ ^1 :diamond\_block { send "Hello World!"; }        |
+| entity                  | while \*\*N entity \*\*N \*\*N \*\*N \*\*ID ..                              | while 0.05 entity ^ ^ ^1 :creeper,:zombie { send "Hello World!"; }      |
 | dimension               | while \*\*N dimension \*\*dimension\_name ..                                | while 0.05 dimension the\_nether { send "Hello World!"; }               |
 | effect\_duration        | while \*\*N effect\_duration \*\*ID \*\*+N ..                               | while 0.05 effect\_duration :poison >=1 { send "Hello World!"; }        |
 | effect\_amplifier       | while \*\*N effect\_amplifier \*\*ID \*\*+N ..                              | while 0.05 effect\_amplifier :poison >=1 { send "Hello World!"; }       |
