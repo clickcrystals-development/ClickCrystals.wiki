@@ -1,4 +1,7 @@
-# Introduction<a id="docs-internal-guid-72140a4b-7fff-db38-2b6e-ca559f0a3a7d"></a>
+<!--StartFragment-->
+
+
+# Introduction
 
 _ClickCrystalsScript (or CCS) is a custom scripting language used to create modules, macros, auto farms, hotkey binds, and much more through the mod ClickCrystals._
 
@@ -16,11 +19,11 @@ In this Wiki, we’ll cover these aspects of scripting with ClickCrystals:
 
 * Writing and running your own scripts
 
-_This documentation is written for versions of ClickCrystals_ **_1.2.6_** _or above. Please note that there are versions of Minecraft that may be unsupported for this version of ClickCrystals._
+_This documentation is written for versions of ClickCrystals_ **_1.2.9_** _or above. Please note that there are versions of Minecraft that may be unsupported for this version of ClickCrystals._
 
 _Before you continue, it is_ **_strongly_** _recommended you click on “Show document outline” on the side to help you see the overview\._
 
-__![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeyAbDQQuIqUo-3gQEnlUwF-B1B8bKrIWcicx_FBkU3qALvP5LONqVhkViifaaT0LbwDd9_Wy29mcfQWZOl-jCx8OU8ytDs-gntnjABxuuqYujUMmkgFHtoU7Up01PVI65lqDbcpRdgl6sfisDCf1jWf2q6?key=D-SOnlrC83TNFlN_GcIXaQ)__
+__![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXd-pI6ma8PlmY4SGsvwE-fVdmf1jGzHG4LYoXiF86UaN90XVmeWj4ay_VAk34XPO2iYZfY6aMugw1Z8xrxVBNh26c325UY9XCM36xv92wX9p01fHZ799PIuR3yNleBZ1q7pLJLR2dmsPzSBbKpYX_9VbNQD?key=D-SOnlrC83TNFlN_GcIXaQ)__
 
 
 ## More Information
@@ -47,14 +50,14 @@ If you are a developer and would rather build the jar yourself, ClickCrystals is
 
 When in-game, you can press on the apostrophe key on your keyboard. The key should look like this: **‘** .  Another name for the apostrophe is called _the single quote_**_._** 
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdMeGrAys0adhq2yPzEp78Rs4-icfFZhqt6xtBvP3TrOo7uH68VX5IQmYG28o8zLKQV29U2tp_xGk1kSywti476nLugTlnrHIg44mtSuFML_A5_r_meihH7BuydMmcwz0leiJ6VoM5YnWJ2hV2eAd8QGA6H?key=D-SOnlrC83TNFlN_GcIXaQ)
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXf8rtR9dsSEqBVKSpvzRKoq6dO1jcbBqdr0_5WvjvG3qtwQy7f3O3BJsvbOWWAMKwR7kzaIS5lSp7piHDxTJlFv7xg81gPM8M8q1DPHqmRgiMA3qnF1ybd-lt-gUzzF3B8qii6NmA3Z3d3bj5KDHjwFYQ4p?key=D-SOnlrC83TNFlN_GcIXaQ)
 
 
 ## Navigating GUI
 
 Once the home page has opened, you can either search up modules from the search bar or Browse the client options. For the sake of this tutorial, we will be checking out the “Browse Modules” option.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdOMCJ6RCx9hhKEFQdHFJkUBaFd-uhM4pBZOmn2rkWzRheoRCuzvndEN-l6GhNw98trTkvKUZRaQlj74W9gBJbbldIkPSv_gp8IWKxdRxoA70COeDGxhXK2A0T8CWaThDMCLX1Jc240j2A1uu9oL0Io9deQ?key=D-SOnlrC83TNFlN_GcIXaQ)
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXf2BJFPaQ7BTtPoG8lZjPBTMX9dctmMp3o0cNq-dSFITLs9u1QGxQ-XlfmX0DWLkJ_cjkIq181NgBXkJUcr89NEexy4rqOZHgA0AxApmtx6oV-uyL-BMd2TeXXFv__oa_BD2044n7KIIiVhQPlgDFxn_3EV?key=D-SOnlrC83TNFlN_GcIXaQ)
 
 ***
 
@@ -63,13 +66,13 @@ Once the home page has opened, you can either search up modules from the search 
 
 When ClickCrystals first launches, it would create a folder named **.clickcrystals** inside of your **.minecraft** folder.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXemOmm1KsqVeAhaUzwCjhgSgTGLic_zGUjf9qfUqnqo0uIEMdFeCiFJWl8vOWrVaZ1E2I_Zi8jV6sATA-SeSWgUJn10vLJQRdcPOOszAWVxT4tozefZsdQfCVXSf29MB-qzAFfuakpDx7TLlID1X_IZGGMM?key=D-SOnlrC83TNFlN_GcIXaQ)![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdt9f8MTX5UcGekYCwsYI0-8XujD7vIN3rAzs3tXxx2a7eI5OWdcdzy_fuansuBr1KvS3fN3ioPRPDMdCWUqR0jOKFZ6uhf9treoeDDiTolXyRRu4iVqwm1qL8UOpaWvIVT4qJQ063kDEWE8aHpQi0N51YM?key=D-SOnlrC83TNFlN_GcIXaQ)
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXczDNAx2YlMkNfcmoTyXuXpJzCYZ-rA_gGV8kOCAvjX_LI1udyqI4fbLK1JiMagosN6IuSshL5sZGXaPGuD35vimfQJQjI6cH6SMmDCOHr6eDu01MnWwzpwTIcojWkWT14RQg1MlC2zJ2uZQtmFXRtrQnU5?key=D-SOnlrC83TNFlN_GcIXaQ)![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcseJRWxMP_H4dUTenKIFQ6irY9qB2h63aVhjCMDcqCtseuTxCGsheV8z901iqvxSNvVLVQybQSpk6-j8iWS3a2727Zf-GGBJ9Ynqtd2oVAPM_3lfKLjTbj5q4Qmke3p7j0FvcyXi1DPNpuTpyUHPyIXIWa?key=D-SOnlrC83TNFlN_GcIXaQ)
 
 To access your **.minecraft** folder, press **Win+R** and type the following. A folder should pop up and in it select **.minecraft**. Inside of that folder you should see another one at the top named **.clickcrystals.**
 
 There are a few key components in your **.clickcrystals** folder. These include your config, clickcrystals log, profile data, profiles folder, and scripts folder. This wiki will be covering the **scripts folder** located in **.minecraft/.clickcrystals/scripts**.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXehnJRpFUZI6czyVrzhfAUaG54fTFwe1LufD4iV_byCv6VGpFU1eyK-rjg0YW7ohszRjsup3OtfwFi9mPEITnnWE_mzjEfQ-UZOJDbYdIIMCHQzewYTx6XmN-BIqb-VATGTmcHRsyvKr1P6oOPvtLlLfMff?key=D-SOnlrC83TNFlN_GcIXaQ)
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdIzCAnn8KR-nn-yx23-sBEtq3PBC0sD0ptWw-E7RLboi2Nr2mVBOwD9-XxW4-XR0YSic8bwkgHbWRg7kXao48EQ3BRM0nWEUrmborP7DB68QG0e8xuTh7_WzbA6ZXLjYptjZgT0uYl3VYTV1mpmUP1enNl?key=D-SOnlrC83TNFlN_GcIXaQ)
 
 
 ## Navigating With VSCode
@@ -81,22 +84,22 @@ VSCode provides a fast and easier way to navigate your folders and files. The au
 
 To use VSCode, you must first open a folder locally. To do this type the command **,folder** in chat. Remember that the default command prefix bind is set to **comma**.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcq1X6MI-2k4Y1nhsJOVi3rDUxQojde_bsphO1B3-I6Ow6wB7c74fkXZB2KwD633SUWRAET4hfXYhNdpGLJEywbPLegExIgSETLR0vh-wMeVFYDnfZ9NqccE7LEsdusclpk7-XbWi-Msuw0P1J_wCz69nlB?key=D-SOnlrC83TNFlN_GcIXaQ)
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcsvFPp85dh7890UtNluxKj1jHsaH93b_z7MVPMcWaTeChKaMyjDCASywQ0Ayw22loVnCY6brCprOvPP0UccBBw5rz8YeCTGudb3XkLSwoFhnGzCAM2I235Ld2xRHwhbSFlDjyIokbdMS1scT-0sGE19s3E?key=D-SOnlrC83TNFlN_GcIXaQ)
 
 You can then open this folder to VSCode by clicking on the “Open Folder” button and then selecting the **.clickcrystals** folder.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdSEGBkROkT182oaNYhCKlX42YBWyy5FSc0fyxmrOGuqNeVynmcH0InJt_AToxLyffpJMpWCsM2fFuyI9JPnQJm4G-03LhuwLnNb_lW3xekQ8Olhd6FFe3K7M4hlZGDtINkJ8ymdevWWIhUrZOZo9TBO8ek?key=D-SOnlrC83TNFlN_GcIXaQ)
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcCJYtVypkPi5rxTxtLaK2aZqGjBxa2qeDQGhmKrA2lAIGX6sVsYzQYkXcmjmHxBdxeHt1Bme7Vgmo37PAM9Kq38ZlSwNaGS7y0LvezvNmCdql5RUuVO3JxRiJznvqvsEr0xzcNO-9BDd0mAC6co5shiXsX?key=D-SOnlrC83TNFlN_GcIXaQ)
 
 
 ## Creating Script Files
 
 Now that you have everything set up in VSCode, you can start creating your script files. To do this click on the “New File” icon at the top of the navigation bar.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXd3azMXoMHqMVeQ7edX2XNvBZwq5wlVCaOgwwfUokh-Opr0qOv__0wq43wdsyBj7R_7EfzRIel7CVdQgaxS8ST6UKXRKTeqEsDMCZObpU_zydglN3tsVKLA25Eb8gcpwDxqQy9_a6EHDSJryDbs0QaOFazZ?key=D-SOnlrC83TNFlN_GcIXaQ)
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeuTd8pG3avT2Qb4ppAWRj5EXCK6lWIwZJYfufEPivxRLK9n0frKVEZDtaW2HLS26xFC4tWXhA9BLFa9JP8tFk7IRDNoL6L4AOChEleGrRf_kDgKzLIdA_fbkWHZdIVhLjjFiUvBwyEEEzs_FmD8kGabBRC?key=D-SOnlrC83TNFlN_GcIXaQ)
 
 Name the file whatever you want, but the convention is to have all lowercase with hyphens instead of spaces or underscores. The file name extension, however, remains as **.ccs** at all times.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeNfxdcasY5cijcVQTbGIPnvBh4sPM-7gqyCN1K7QYmy9P0UfDjdmzN1uBgNJZ_ru1SAIUvcWFs0kws5L4m2MlIrEREqHpetJBZA2ucqm2b5ZPHTJpFROxqrKAM4SkO-JxVwErlVW4ECOIFNZ0EAgdBc7j0?key=D-SOnlrC83TNFlN_GcIXaQ)
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeblxFCjHd59kwd7eW19FS6MYZwJvlPv9Ojx4fLd250tczpDp07Hsb2UqyuOG4RsQDDYFtYegx2_Fk5RT-Go-IqnppiSmFgIC5v23kawMsILBGHEJ0DDxzgNQXhpopq9PbqDfW3uRY3fxBbjNIrKfeQE6X4?key=D-SOnlrC83TNFlN_GcIXaQ)
 
 Once the file has been created, a preview would open to the right. Now you can start scripting! Remember to **Ctrl+S** to save any changes.
 
@@ -141,6 +144,8 @@ Now, let’s dive deep into scripting.
 |              | [throw](https://docs.google.com/document/d/1S6KsBGq7zUvMBJRfUI_S0BDn9SPHDZ_zN5tIXILWE6k/edit#heading=h.7dbp4thmr63c)           | Throws an exception (error) with the message from the next quoted message.                                            |
 |              | [exit](https://docs.google.com/document/d/1S6KsBGq7zUvMBJRfUI_S0BDn9SPHDZ_zN5tIXILWE6k/edit#heading=h.rnpsxqns4k63)            | Exits the Java JVM with the specified exit code.                                                                      |
 |              | [function](https://docs.google.com/document/d/1S6KsBGq7zUvMBJRfUI_S0BDn9SPHDZ_zN5tIXILWE6k/edit#heading=h.v8yhw1p7dxf5)        | Calls a script function with the specified name.                                                                      |
+|              | cancel\_packet                                                                                                                 | Cancels the next packet with the specified type                                                                       |
+|              | uncancel\_packet                                                                                                               | Removes the packet from cancel queue                                                                                  |
 | Client       | [module](https://docs.google.com/document/d/1S6KsBGq7zUvMBJRfUI_S0BDn9SPHDZ_zN5tIXILWE6k/edit#heading=h.vc6hnel42q1j)          | Manages modules with the specified module id.                                                                         |
 |              | [description](https://docs.google.com/document/d/1S6KsBGq7zUvMBJRfUI_S0BDn9SPHDZ_zN5tIXILWE6k/edit#heading=h.7dbp4thmr63c)     | Sets the description of the current script module to the next quoted message.                                         |
 |              | [config](https://docs.google.com/document/d/1S6KsBGq7zUvMBJRfUI_S0BDn9SPHDZ_zN5tIXILWE6k/edit#heading=h.jq4n9f4d6g99)          | Manages the config for ClickCrystals.                                                                                 |
@@ -187,10 +192,10 @@ _A script line is a singular script command. This could sometimes be chained usi
 |                                                                                                                                                                                                                                            |                                                                                                                                                                                                                                             |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **A Script Line**                                                                                                                                                                                                                          | **A Script Block**                                                                                                                                                                                                                          |
-| ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdX3SRSjqPfX6Pv3baR3o31MYPzfDtYhTaxCyLPAOFCCHNMqhOVQrEFx-BhspOlOXwMLdSttIxX8_8iXtF_H97jdZAEGwVq2rQ66JlyeChzfYIqjIVd3_3FzGDLPzMpHhSnpC3i-RW56dTzbj6eyZuejxU?key=D-SOnlrC83TNFlN_GcIXaQ) | ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXefbGV2VxqqkIyckbX8q4EO6fgSya6bLWsmZLIYEobCdilfqSJ5mYAAQVRtOocc9rphCHolPBJ4XZ4ZeqqcitPIf85ZHqltEYnoxmSjQtaczaUKwkkZ6bd9FT8jFrsZQg6iQUMdoUKzyAnSufZIuPO1SAL1?key=D-SOnlrC83TNFlN_GcIXaQ) |
+| ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdPp2-0d8WLaUFfGvH5PtHqhVVHA2YrbGkviAdRczXUfM7BHbQ1bBIkgq76O4dt8yrdel3VdkhVjEMJY0O9vB4QjD4Eb0qJCkjo8BJf2rTUHtynYuOSe9xpLa47hYRaLLC0n8uudUWN4Fmlhk_mMSka_XM?key=D-SOnlrC83TNFlN_GcIXaQ) | ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdXFLRwhZ8yCU0bZgTCU0iuqvaQPNCeIAvlUukJ-iTvlDRdfW2lGYoWxHm1hezlQ5kMX2eh4HgJBYILNcZKPcV4Wl1BZMrWhqQmYiWeOQAI4aUrvQTJ0AUaV1wnjwcPRRE65A5JdBBkHjN1L9kQmZER5Vsm?key=D-SOnlrC83TNFlN_GcIXaQ) |
 
 
-## Declaring a Custom Module![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfh9bid0C0MuXLlM2FgnBaq42x9966fXjpeN36ZnL7F_gAfeY0n2XmhRhs68kWz2Znn3vZuXrGGabvzD3Nveq3Xje7OTWzwqpXDTj7w5Br-jQ1R5W_olrmBPE2Z8eZ89At-0iEzft-kLpS_Dwgv66XxAzDF?key=D-SOnlrC83TNFlN_GcIXaQ)
+## Declaring a Custom Module![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfSJCaYnTF06_39kUNoM3863AL34rtR5wd8F5CV6arNXFLmEZMhDvuAdPEEaGaF6TuU6Sk0dtSksjpPfhOoZmiHMalkBLdRd0Ddn3LaEU_76p0wxJUA0g-V1hftHZKg-ciSVYOC966tuMLwOpBL9JUzjDDG?key=D-SOnlrC83TNFlN_GcIXaQ)
 
 _All custom modules have a module id and a description to start off with. A module id is a singular lower-case string with hyphens instead of spaces. A description is surrounded by quotations. Both of these elements can be declared using the “_[_define_](https://docs.google.com/document/d/1S6KsBGq7zUvMBJRfUI_S0BDn9SPHDZ_zN5tIXILWE6k/edit#heading=h.ltce9uul4i0b)_” command._
 
@@ -294,19 +299,25 @@ _Evaluates an if statement._
 | in\_game                | if in\_game ..                                                                                                                               | if in\_game { send "I'm in the world, but I could be AFK."; }                      |
 | playing                 | if playing ..                                                                                                                                | if playing { send "I'm in the world and not AFK."; }                               |
 | chance\_of              | if chance\_of \*\*N ..                                                                                                                       | if chance\_of 50 { send "A 50/50 chance!"; }                                       |
-| on\_ground              | If the reference entity is on ground                                                                                                         | if on\_ground { send "Hello World!"; }                                             |
-| on\_fire                | If the reference entity is on fire                                                                                                           | if on\_fire { send "Hello World!"; }                                               |
-| frozen                  | If the reference entity is frozen                                                                                                            | if frozen { send "Hello World!"; }                                                 |
-| has\_equipment          | If the reference entity has this item equipped                                                                                               | if has\_equipment #netherite { send "Hello World!"; }                              |
-| blocking                | If the reference entity is blocking with a shield                                                                                            | if blocking { send "Hello World!"; }                                               |
-| in\_singleplayer        | If the client is in singleplayer                                                                                                             | if in\_singleplayer { send "Hello World!"; }                                       |
-| hurt\_time              | If the reference entity’s hurt time value is in this range                                                                                   | if hurt\_time >=1 { send "Hello World!"; }                                         |
-| cursor\_item            | If the client’s cursor item matches this item (only works in inventory GUI)                                                                  | if cursor\_item #totem { send "Hello World!"; }                                    |
-| moving                  | If the reference entity is moving                                                                                                            | if moving { send "Hello World!"; }                                                 |
-| colliding               | If the reference entity is colliding vertically or horizontally                                                                              | if colliding { send "Hello World!"; }                                              |
-| colliding\_horizontally | If the reference entity is colliding horizontally                                                                                            | if colliding\_horizontally { send "Hello World!"; }                                |
-| colliding\_vertically   | If the reference entity is colliding vertically (true if on ground)                                                                          | if colliding\_vertically { send "Hello World!"; }                                  |
-| reference\_entity       | If the script’s reference entity is a type of this entity                                                                                    | if reference\_entity :player,:skeleton { send "Hello World!"; }                    |
+| on\_ground              | if on\_ground ..                                                                                                                             | if on\_ground { send "Hello World!"; }                                             |
+| on\_fire                | if on\_fire ..                                                                                                                               | if on\_fire { send "Hello World!"; }                                               |
+| frozen                  | if frozen ..                                                                                                                                 | if frozen { send "Hello World!"; }                                                 |
+| has\_equipment          | if has\_equipment \*\*ID ..                                                                                                                  | if has\_equipment #netherite { send "Hello World!"; }                              |
+| blocking                | if blocking ..                                                                                                                               | if blocking { send "Hello World!"; }                                               |
+| in\_singleplayer        | if in\_singleplayer ..                                                                                                                       | if in\_singleplayer { send "Hello World!"; }                                       |
+| hurt\_time              | if hurt\_time \*\*+n ..                                                                                                                      | if hurt\_time >=1 { send "Hello World!"; }                                         |
+| cursor\_item            | if cursor\_item \*\*ID ..                                                                                                                    | if cursor\_item #totem { send "Hello World!"; }                                    |
+| moving                  | if moving ..                                                                                                                                 | if moving { send "Hello World!"; }                                                 |
+| colliding               | if colliding ..                                                                                                                              | if colliding { send "Hello World!"; }                                              |
+| colliding\_horizontally | if colliding\_horizontally ..                                                                                                                | if colliding\_horizontally { send "Hello World!"; }                                |
+| colliding\_vertically   | if colliding\_vertically ..                                                                                                                  | if colliding\_vertically { send "Hello World!"; }                                  |
+| reference\_entity       | if reference\_entity \*\*ID ..                                                                                                               | if reference\_entity :player,:skeleton { send "Hello World!"; }                    |
+| hunger                  | if hunger \*\*+N ..                                                                                                                          | if hunger <=20 { send “Hello World!”; }                                            |
+| jumping                 | if jumping ..                                                                                                                                | if jumping { send “Jumping”; }                                                     |
+| hovering\_over          | if hovering\_over \*\*ID ..                                                                                                                  | if hovering\_over #totem { input key f; }                                          |
+| dead                    | if dead ..                                                                                                                                   | if dead { send “I am dead”; }                                                      |
+| item\_count             | if item\_count \*\*ID \*\*+N ..                                                                                                              | if item\_count #pearls <=1 { send “Ender pearls are almost used up!”; }            |
+| item\_durability        | if item\_durability \*\*ID \*\*+N                                                                                                            | if item\_durability #sword <=0.1 { send “Your sword is breaking!”; }               |
 
 
 #### All Conditions & Meanings
@@ -354,6 +365,12 @@ _Evaluates an if statement._
 | colliding\_horizontally | If the reference entity is colliding horizontally                                                                                                  |
 | colliding\_vertically   | If the reference entity is colliding vertically (true if on ground)                                                                                |
 | reference\_entity       | If the script’s reference entity is a type of this entity                                                                                          |
+| hunger                  | Compares script’s reference entity’s hunger or saturation to a value                                                                               |
+| jumping                 | If the player is jumping                                                                                                                           |
+| hovering\_over          | If the player is hovering over an item in the inventory                                                                                            |
+| dead                    | If the script’s reference entity is dead                                                                                                           |
+| item\_count             | Compares the item’s count with a value                                                                                                             |
+| item\_durability        | Compares the item’s count with a decimal value representing use progress                                                                           |
 
 
 ### Command: while, while\_not
@@ -363,49 +380,55 @@ _Loops a script block or line until a condition is not met._
 
 #### All Conditions & Examples
 
-|                         |                                                                             |                                                                         |
-| ----------------------- | --------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
-| **Name**                | **Usage**                                                                   | **Example**                                                             |
-| holding                 | while \*\*N holding \*\*ID ..                                               | while 0.05 holding :diamond { send "Hello World!"; }                    |
-| off\_holding            | while \*\*N off\_holding \*\*ID ..                                          | while 0.05 off\_holding :diamond { send "Hello World!"; }               |
-| inventory\_has          | while \*\*N inventory\_has \*\*ID ..                                        | while 0.05 inventory\_has :diamond { send "Hello World!"; }             |
-| hotbar\_has             | while \*\*N hotbar\_has \*\*ID ..                                           | while 0.05 hotbar\_has :diamond { send "Hello World!"; }                |
-| target\_block           | while \*\*N target\_block \*\*ID ..                                         | while 0.05 target\_block :diamond\_block { send "Hello World!"; }       |
-| target\_entity          | while \*\*N target\_entity \*\*ID ..                                        | while 0.05 target\_entity :creeper { send "Hello World!"; }             |
-| targeting\_entity       | while \*\*N targeting\_entity ..                                            | while 0.05 targeting\_entity { send "Hello World!"; }                   |
-| targeting\_block        | while \*\*N targeting\_block ..                                             | while 0.05 targeting\_block { send "Hello World!"; }                    |
-| input\_active           | while \*\*N input\_active \*\*input ..                                      | while 0.05 input\_active attack { send "Hello World!"; }                |
-| block\_in\_range        | while \*\*N block\_in\_range \*\*ID \*\*N ..                                | while 0.05 block\_in\_range #diamond\_ore 16.0 { send "Hello World!"; } |
-| entity\_in\_range       | while \*\*N entity\_in\_range \*\*ID \*\*N ..                               | while 0.05 entity\_in\_range :zombie 16.0 { send "Hello World!"; }      |
-| attack\_progress        | while \*\*N attack\_progress \*\*+N ..                                      | while 0.05 attack\_progress >=0.9 { send "Hello World!"; }              |
-| health                  | while \*\*N health \*\*+N ..                                                | while 0.05 health >=20.0 { send "Hello World!"; }                       |
-| armor                   | while \*\*N armor \*\*+N ..                                                 | while 0.05 armor >=20.0 { send "Hello World!"; }                        |
-| pos\_x                  | while \*\*N pos\_x \*\*+N ..                                                | while 0.05 pos\_x >=20.0 { send "Hello World!"; }                       |
-| pos\_y                  | while \*\*N pos\_y \*\*+N ..                                                | while 0.05 pos\_y >=20.0 { send "Hello World!"; }                       |
-| pos\_z                  | while \*\*N pos\_z \*\*+N ..                                                | while 0.05 pos\_z >=20.0 { send "Hello World!"; }                       |
-| module\_enabled         | while \*\*N module\_enabled \*\*a-module-id ..                              | while 0.05 module\_enabled armor-hud { send "Hello World!"; }           |
-| module\_disabled        | while \*\*N module\_disabled \*\*a-module-id ..                             | while 0.05 module\_disabled armor-hud { send "Hello World!"; }          |
-| block                   | while \*\*N block \*\*N \*\*N \*\*N \*\*ID ..                               | while 0.05 block ^ ^ ^1 :diamond\_block { send "Hello World!"; }        |
-| entity                  | while \*\*N entity \*\*N \*\*N \*\*N \*\*ID ..                              | while 0.05 entity ^ ^ ^1 :creeper,:zombie { send "Hello World!"; }      |
-| dimension               | while \*\*N dimension \*\*dimension\_name ..                                | while 0.05 dimension the\_nether { send "Hello World!"; }               |
-| effect\_duration        | while \*\*N effect\_duration \*\*ID \*\*+N ..                               | while 0.05 effect\_duration :poison >=1 { send "Hello World!"; }        |
-| effect\_amplifier       | while \*\*N effect\_amplifier \*\*ID \*\*+N ..                              | while 0.05 effect\_amplifier :poison >=1 { send "Hello World!"; }       |
-| in\_game                | while \*\*N in\_game ..                                                     | while 0.05 in\_game { send "I'm in the world, but I could be AFK."; }   |
-| playing                 | while \*\*N playing ..                                                      | while 0.05 playing { send "I'm in the world and not AFK."; }            |
-| chance\_of              | while \*\*N chance\_of \*\*N ..                                             | while 0.05 chance\_of 50 { send "A 50/50 chance!"; }                    |
-| on\_ground              | If the reference entity is on ground                                        | if on\_ground { send "Hello World!"; }                                  |
-| on\_fire                | If the reference entity is on fire                                          | if on\_fire { send "Hello World!"; }                                    |
-| frozen                  | If the reference entity is frozen                                           | if frozen { send "Hello World!"; }                                      |
-| has\_equipment          | If the reference entity has this item equipped                              | if has\_equipment #netherite { send "Hello World!"; }                   |
-| blocking                | If the reference entity is blocking with a shield                           | if blocking { send "Hello World!"; }                                    |
-| in\_singleplayer        | If the client is in singleplayer                                            | if in\_singleplayer { send "Hello World!"; }                            |
-| hurt\_time              | If the reference entity’s hurt time value is in this range                  | if hurt\_time >=1 { send "Hello World!"; }                              |
-| cursor\_item            | If the client’s cursor item matches this item (only works in inventory GUI) | if cursor\_item #totem { send "Hello World!"; }                         |
-| moving                  | If the reference entity is moving                                           | if moving { send "Hello World!"; }                                      |
-| colliding               | If the reference entity is colliding vertically or horizontally             | if colliding { send "Hello World!"; }                                   |
-| colliding\_horizontally | If the reference entity is colliding horizontally                           | if colliding\_horizontally { send "Hello World!"; }                     |
-| colliding\_vertically   | If the reference entity is colliding vertically (true if on ground)         | if colliding\_vertically { send "Hello World!"; }                       |
-| reference\_entity       | If the script’s reference entity is a type of this entity                   | if reference\_entity :player,:skeleton { send "Hello World!"; }         |
+|                         |                                                 |                                                                            |
+| ----------------------- | ----------------------------------------------- | -------------------------------------------------------------------------- |
+| **Name**                | **Usage**                                       | **Example**                                                                |
+| holding                 | while \*\*N holding \*\*ID ..                   | while 0.05 holding :diamond { send "Hello World!"; }                       |
+| off\_holding            | while \*\*N off\_holding \*\*ID ..              | while 0.05 off\_holding :diamond { send "Hello World!"; }                  |
+| inventory\_has          | while \*\*N inventory\_has \*\*ID ..            | while 0.05 inventory\_has :diamond { send "Hello World!"; }                |
+| hotbar\_has             | while \*\*N hotbar\_has \*\*ID ..               | while 0.05 hotbar\_has :diamond { send "Hello World!"; }                   |
+| target\_block           | while \*\*N target\_block \*\*ID ..             | while 0.05 target\_block :diamond\_block { send "Hello World!"; }          |
+| target\_entity          | while \*\*N target\_entity \*\*ID ..            | while 0.05 target\_entity :creeper { send "Hello World!"; }                |
+| targeting\_entity       | while \*\*N targeting\_entity ..                | while 0.05 targeting\_entity { send "Hello World!"; }                      |
+| targeting\_block        | while \*\*N targeting\_block ..                 | while 0.05 targeting\_block { send "Hello World!"; }                       |
+| input\_active           | while \*\*N input\_active \*\*input ..          | while 0.05 input\_active attack { send "Hello World!"; }                   |
+| block\_in\_range        | while \*\*N block\_in\_range \*\*ID \*\*N ..    | while 0.05 block\_in\_range #diamond\_ore 16.0 { send "Hello World!"; }    |
+| entity\_in\_range       | while \*\*N entity\_in\_range \*\*ID \*\*N ..   | while 0.05 entity\_in\_range :zombie 16.0 { send "Hello World!"; }         |
+| attack\_progress        | while \*\*N attack\_progress \*\*+N ..          | while 0.05 attack\_progress >=0.9 { send "Hello World!"; }                 |
+| health                  | while \*\*N health \*\*+N ..                    | while 0.05 health >=20.0 { send "Hello World!"; }                          |
+| armor                   | while \*\*N armor \*\*+N ..                     | while 0.05 armor >=20.0 { send "Hello World!"; }                           |
+| pos\_x                  | while \*\*N pos\_x \*\*+N ..                    | while 0.05 pos\_x >=20.0 { send "Hello World!"; }                          |
+| pos\_y                  | while \*\*N pos\_y \*\*+N ..                    | while 0.05 pos\_y >=20.0 { send "Hello World!"; }                          |
+| pos\_z                  | while \*\*N pos\_z \*\*+N ..                    | while 0.05 pos\_z >=20.0 { send "Hello World!"; }                          |
+| module\_enabled         | while \*\*N module\_enabled \*\*a-module-id ..  | while 0.05 module\_enabled armor-hud { send "Hello World!"; }              |
+| module\_disabled        | while \*\*N module\_disabled \*\*a-module-id .. | while 0.05 module\_disabled armor-hud { send "Hello World!"; }             |
+| block                   | while \*\*N block \*\*N \*\*N \*\*N \*\*ID ..   | while 0.05 block ^ ^ ^1 :diamond\_block { send "Hello World!"; }           |
+| entity                  | while \*\*N entity \*\*N \*\*N \*\*N \*\*ID ..  | while 0.05 entity ^ ^ ^1 :creeper,:zombie { send "Hello World!"; }         |
+| dimension               | while \*\*N dimension \*\*dimension\_name ..    | while 0.05 dimension the\_nether { send "Hello World!"; }                  |
+| effect\_duration        | while \*\*N effect\_duration \*\*ID \*\*+N ..   | while 0.05 effect\_duration :poison >=1 { send "Hello World!"; }           |
+| effect\_amplifier       | while \*\*N effect\_amplifier \*\*ID \*\*+N ..  | while 0.05 effect\_amplifier :poison >=1 { send "Hello World!"; }          |
+| in\_game                | while \*\*N in\_game ..                         | while 0.05 in\_game { send "I'm in the world, but I could be AFK."; }      |
+| playing                 | while \*\*N playing ..                          | while 0.05 playing { send "I'm in the world and not AFK."; }               |
+| chance\_of              | while \*\*N chance\_of \*\*N ..                 | while 0.05 chance\_of 50 { send "A 50/50 chance!"; }                       |
+| on\_ground              | while on\_ground ..                             | while  on\_ground { send "Hello World!"; }                                 |
+| on\_fire                | while on\_fire ..                               | while on\_fire { send "Hello World!"; }                                    |
+| frozen                  | while frozen ..                                 | while frozen { send "Hello World!"; }                                      |
+| has\_equipment          | while has\_equipment \*\*ID ..                  | while has\_equipment #netherite { send "Hello World!"; }                   |
+| blocking                | while blocking ..                               | while blocking { send "Hello World!"; }                                    |
+| in\_singleplayer        | while in\_singleplayer ..                       | while in\_singleplayer { send "Hello World!"; }                            |
+| hurt\_time              | while hurt\_time \*\*+n ..                      | while hurt\_time >=1 { send "Hello World!"; }                              |
+| cursor\_item            | while cursor\_item \*\*ID ..                    | while cursor\_item #totem { send "Hello World!"; }                         |
+| moving                  | while moving ..                                 | while moving { send "Hello World!"; }                                      |
+| colliding               | while colliding ..                              | while colliding { send "Hello World!"; }                                   |
+| colliding\_horizontally | while colliding\_horizontally ..                | while colliding\_horizontally { send "Hello World!"; }                     |
+| colliding\_vertically   | while colliding\_vertically ..                  | while colliding\_vertically { send "Hello World!"; }                       |
+| reference\_entity       | while reference\_entity \*\*ID ..               | while reference\_entity :player,:skeleton { send "Hello World!"; }         |
+| hunger                  | while hunger \*\*+N ..                          | while hunger <=20 { send “Hello World!”; }                                 |
+| jumping                 | while jumping ..                                | while jumping { send “Jumping”; }                                          |
+| hovering\_over          | while hovering\_over \*\*ID ..                  | while hovering\_over #totem { input key f; }                               |
+| dead                    | while dead ..                                   | while dead { send “I am dead”; }                                           |
+| item\_count             | while item\_count \*\*ID \*\*+N ..              | while item\_count #pearls <=1 { send “Ender pearls are almost used up!”; } |
+| item\_durability        | while item\_durability \*\*ID \*\*+N            | while item\_durability #sword <=0.1 { send “Your sword is breaking!”; }    |
 
 
 ### Command: execute
@@ -741,6 +764,205 @@ Modify movement/position
 
 - ^ to represent relativity vector-wise
 
+
+### Command: cancel\_packet
+
+Adds a packet type to a queue, then cancels the next packet that gets sent or received with the same type from the queue.
+
+|                                   |                                        |
+| --------------------------------- | -------------------------------------- |
+| **Usage**                         | **Example**                            |
+| cancel\_packet c2s \*\*packetName | cancel\_packet c2s playerInteractBlock |
+| cancel\_packet s2c \*\*packetName | cancel\_packet s2c playerInteractBlock |
+
+
+#### Packet Types
+
+\*\*packetName is a special argument that specifies the packet type to queue. A list of these packet types can be found in 
+
+|                                          |          |                                 |
+| :--------------------------------------: | :------: | :-----------------------------: |
+|                **Packet**                | **Type** |         **Scripting ID**        |
+|        AcknowledgeChunksC2SPacket        |    C2S   |        acknowledgeChunks        |
+|    AcknowledgeReconfigurationC2SPacket   |    C2S   |    acknowledgeReconfiguration   |
+|          AdvancementTabC2SPacket         |    C2S   |          advancementTab         |
+|         BoatPaddleStateC2SPacket         |    C2S   |         boatPaddleState         |
+|            BookUpdateC2SPacket           |    C2S   |            bookUpdate           |
+|           ButtonClickC2SPacket           |    C2S   |           buttonClick           |
+|        ChatCommandSignedC2SPacket        |    C2S   |        chatCommandSigned        |
+|           ChatMessageC2SPacket           |    C2S   |           chatMessage           |
+|            ClickSlotC2SPacket            |    C2S   |            clickSlot            |
+|          ClientCommandC2SPacket          |    C2S   |          clientCommand          |
+|           ClientStatusC2SPacket          |    C2S   |           clientStatus          |
+|        CloseHandledScreenC2SPacket       |    C2S   |        closeHandledScreen       |
+|         CommandExecutionC2SPacket        |    C2S   |         commandExecution        |
+|           CraftRequestC2SPacket          |    C2S   |           craftRequest          |
+|     CreativeInventoryActionC2SPacket     |    C2S   |     creativeInventoryAction     |
+|     DebugSampleSubscriptionC2SPacket     |    C2S   |     debugSampleSubscription     |
+|            HandSwingC2SPacket            |    C2S   |            handSwing            |
+|         JigsawGeneratingC2SPacket        |    C2S   |         jigsawGenerating        |
+|      MessageAcknowledgmentC2SPacket      |    C2S   |      messageAcknowledgment      |
+|        PickFromInventoryC2SPacket        |    C2S   |        pickFromInventory        |
+|           PlayerActionC2SPacket          |    C2S   |           playerAction          |
+|           PlayerInputC2SPacket           |    C2S   |           playerInput           |
+|       PlayerInteractBlockC2SPacket       |    C2S   |       playerInteractBlock       |
+|       PlayerInteractEntityC2SPacket      |    C2S   |       playerInteractEntity      |
+|        PlayerInteractItemC2SPacket       |    C2S   |        playerInteractItem       |
+|            PlayerMoveC2SPacket           |    C2S   |            playerMove           |
+|          PlayerSessionC2SPacket          |    C2S   |          playerSession          |
+|          QueryBlockNbtC2SPacket          |    C2S   |          queryBlockNbt          |
+|          QueryEntityNbtC2SPacket         |    C2S   |          queryEntityNbt         |
+|          RecipeBookDataC2SPacket         |    C2S   |          recipeBookData         |
+|      RecipeCategoryOptionsC2SPacket      |    C2S   |      recipeCategoryOptions      |
+|            RenameItemC2SPacket           |    C2S   |            renameItem           |
+|    RequestCommandCompletionsC2SPacket    |    C2S   |    requestCommandCompletions    |
+|       SelectMerchantTradeC2SPacket       |    C2S   |       selectMerchantTrade       |
+|         SlotChangedStateC2SPacket        |    C2S   |         slotChangedState        |
+|        SpectatorTeleportC2SPacket        |    C2S   |        spectatorTeleport        |
+|         TeleportConfirmC2SPacket         |    C2S   |         teleportConfirm         |
+|           UpdateBeaconC2SPacket          |    C2S   |           updateBeacon          |
+|        UpdateCommandBlockC2SPacket       |    C2S   |        updateCommandBlock       |
+|    UpdateCommandBlockMinecartC2SPacket   |    C2S   |    updateCommandBlockMinecart   |
+|         UpdateDifficultyC2SPacket        |    C2S   |         updateDifficulty        |
+|       UpdateDifficultyLockC2SPacket      |    C2S   |       updateDifficultyLock      |
+|           UpdateJigsawC2SPacket          |    C2S   |           updateJigsaw          |
+|      UpdatePlayerAbilitiesC2SPacket      |    C2S   |      updatePlayerAbilities      |
+|        UpdateSelectedSlotC2SPacket       |    C2S   |        updateSelectedSlot       |
+|            UpdateSignC2SPacket           |    C2S   |            updateSign           |
+|       UpdateStructureBlockC2SPacket      |    C2S   |       updateStructureBlock      |
+|           VehicleMoveC2SPacket           |    C2S   |           vehicleMove           |
+|                                          |          |                                 |
+|        AdvancementUpdateS2CPacket        |    S2C   |        advancementUpdate        |
+|      BlockBreakingProgressS2CPacket      |    S2C   |      blockBreakingProgress      |
+|        BlockEntityUpdateS2CPacket        |    S2C   |        blockEntityUpdate        |
+|            BlockEventS2CPacket           |    S2C   |            blockEvent           |
+|           BlockUpdateS2CPacket           |    S2C   |           blockUpdate           |
+|             BossBarS2CPacket             |    S2C   |             bossBar             |
+|         BundleDelimiterS2CPacket         |    S2C   |         bundleDelimiter         |
+|              BundleS2CPacket             |    S2C   |              bundle             |
+|      ChangeUnlockedRecipesS2CPacket      |    S2C   |      changeUnlockedRecipes      |
+|           ChatMessageS2CPacket           |    S2C   |           chatMessage           |
+|         ChatSuggestionsS2CPacket         |    S2C   |         chatSuggestions         |
+|          ChunkBiomeDataS2CPacket         |    S2C   |          chunkBiomeData         |
+|            ChunkDataS2CPacket            |    S2C   |            chunkData            |
+|         ChunkDeltaUpdateS2CPacket        |    S2C   |         chunkDeltaUpdate        |
+|        ChunkLoadDistanceS2CPacket        |    S2C   |        chunkLoadDistance        |
+|    ChunkRenderDistanceCenterS2CPacket    |    S2C   |    chunkRenderDistanceCenter    |
+|            ChunkSentS2CPacket            |    S2C   |            chunkSent            |
+|            ClearTitleS2CPacket           |    S2C   |            clearTitle           |
+|           CloseScreenS2CPacket           |    S2C   |           closeScreen           |
+|        CommandSuggestionsS2CPacket       |    S2C   |        commandSuggestions       |
+|           CommandTreeS2CPacket           |    S2C   |           commandTree           |
+|          CooldownUpdateS2CPacket         |    S2C   |          cooldownUpdate         |
+|       CraftFailedResponseS2CPacket       |    S2C   |       craftFailedResponse       |
+|            DamageTiltS2CPacket           |    S2C   |            damageTilt           |
+|           DeathMessageS2CPacket          |    S2C   |           deathMessage          |
+|           DebugSampleS2CPacket           |    S2C   |           debugSample           |
+|            DifficultyS2CPacket           |    S2C   |            difficulty           |
+|            EndCombatS2CPacket            |    S2C   |            endCombat            |
+|           EnterCombatS2CPacket           |    S2C   |           enterCombat           |
+|       EnterReconfigurationS2CPacket      |    S2C   |       enterReconfiguration      |
+|         EntitiesDestroyS2CPacket         |    S2C   |         entitiesDestroy         |
+|         EntityAnimationS2CPacket         |    S2C   |         entityAnimation         |
+|           EntityAttachS2CPacket          |    S2C   |           entityAttach          |
+|         EntityAttributesS2CPacket        |    S2C   |         entityAttributes        |
+|           EntityDamageS2CPacket          |    S2C   |           entityDamage          |
+|      EntityEquipmentUpdateS2CPacket      |    S2C   |      entityEquipmentUpdate      |
+|       EntityPassengersSetS2CPacket       |    S2C   |       entityPassengersSet       |
+|          EntityPositionS2CPacket         |    S2C   |          entityPosition         |
+|              EntityS2CPacket             |    S2C   |              entity             |
+|         EntitySetHeadYawS2CPacket        |    S2C   |         entitySetHeadYaw        |
+|           EntitySpawnS2CPacket           |    S2C   |           entitySpawn           |
+|        EntityStatusEffectS2CPacket       |    S2C   |        entityStatusEffect       |
+|           EntityStatusS2CPacket          |    S2C   |           entityStatus          |
+|       EntityTrackerUpdateS2CPacket       |    S2C   |       entityTrackerUpdate       |
+|       EntityVelocityUpdateS2CPacket      |    S2C   |       entityVelocityUpdate      |
+|       ExperienceBarUpdateS2CPacket       |    S2C   |       experienceBarUpdate       |
+|        ExperienceOrbSpawnS2CPacket       |    S2C   |        experienceOrbSpawn       |
+|            ExplosionS2CPacket            |    S2C   |            explosion            |
+|             GameJoinS2CPacket            |    S2C   |             gameJoin            |
+|           GameMessageS2CPacket           |    S2C   |           gameMessage           |
+|         GameStateChangeS2CPacket         |    S2C   |         gameStateChange         |
+|           HealthUpdateS2CPacket          |    S2C   |           healthUpdate          |
+|            InventoryS2CPacket            |    S2C   |            inventory            |
+|       ItemPickupAnimationS2CPacket       |    S2C   |       itemPickupAnimation       |
+|           LightUpdateS2CPacket           |    S2C   |           lightUpdate           |
+|              LookAtS2CPacket             |    S2C   |              lookAt             |
+|            MapUpdateS2CPacket            |    S2C   |            mapUpdate            |
+|         NbtQueryResponseS2CPacket        |    S2C   |         nbtQueryResponse        |
+|         OpenHorseScreenS2CPacket         |    S2C   |         openHorseScreen         |
+|            OpenScreenS2CPacket           |    S2C   |            openScreen           |
+|         OpenWrittenBookS2CPacket         |    S2C   |         openWrittenBook         |
+|          OverlayMessageS2CPacket         |    S2C   |          overlayMessage         |
+|             ParticleS2CPacket            |    S2C   |             particle            |
+|         PlayerAbilitiesS2CPacket         |    S2C   |         playerAbilities         |
+|       PlayerActionResponseS2CPacket      |    S2C   |       playerActionResponse      |
+|         PlayerListHeaderS2CPacket        |    S2C   |         playerListHeader        |
+|            PlayerListS2CPacket           |    S2C   |            playerList           |
+|        PlayerPositionLookS2CPacket       |    S2C   |        playerPositionLook       |
+|           PlayerRemoveS2CPacket          |    S2C   |           playerRemove          |
+|          PlayerRespawnS2CPacket          |    S2C   |          playerRespawn          |
+|       PlayerSpawnPositionS2CPacket       |    S2C   |       playerSpawnPosition       |
+|       PlaySoundFromEntityS2CPacket       |    S2C   |       playSoundFromEntity       |
+|            PlaySoundS2CPacket            |    S2C   |            playSound            |
+|      ProfilelessChatMessageS2CPacket     |    S2C   |      profilelessChatMessage     |
+|         ProjectilePowerS2CPacket         |    S2C   |         projectilePower         |
+|     RemoveEntityStatusEffectS2CPacket    |    S2C   |     removeEntityStatusEffect    |
+|          RemoveMessageS2CPacket          |    S2C   |          removeMessage          |
+|        ScoreboardDisplayS2CPacket        |    S2C   |        scoreboardDisplay        |
+|    ScoreboardObjectiveUpdateS2CPacket    |    S2C   |    scoreboardObjectiveUpdate    |
+|       ScoreboardScoreResetS2CPacket      |    S2C   |       scoreboardScoreReset      |
+|      ScoreboardScoreUpdateS2CPacket      |    S2C   |      scoreboardScoreUpdate      |
+|   ScreenHandlerPropertyUpdateS2CPacket   |    S2C   |   screenHandlerPropertyUpdate   |
+|     ScreenHandlerSlotUpdateS2CPacket     |    S2C   |     screenHandlerSlotUpdate     |
+|       SelectAdvancementTabS2CPacket      |    S2C   |       selectAdvancementTab      |
+|          ServerMetadataS2CPacket         |    S2C   |          serverMetadata         |
+|         SetCameraEntityS2CPacket         |    S2C   |         setCameraEntity         |
+|          SetTradeOffersS2CPacket         |    S2C   |          setTradeOffers         |
+|          SignEditorOpenS2CPacket         |    S2C   |          signEditorOpen         |
+|        SimulationDistanceS2CPacket       |    S2C   |        simulationDistance       |
+|          StartChunkSendS2CPacket         |    S2C   |          startChunkSend         |
+|            StatisticsS2CPacket           |    S2C   |            statistics           |
+|            StopSoundS2CPacket            |    S2C   |            stopSound            |
+|             SubtitleS2CPacket            |    S2C   |             subtitle            |
+|        SynchronizeRecipesS2CPacket       |    S2C   |        synchronizeRecipes       |
+|               TeamS2CPacket              |    S2C   |               team              |
+|             TickStepS2CPacket            |    S2C   |             tickStep            |
+|            TitleFadeS2CPacket            |    S2C   |            titleFade            |
+|              TitleS2CPacket              |    S2C   |              title              |
+|           UnloadChunkS2CPacket           |    S2C   |           unloadChunk           |
+|        UpdateSelectedSlotS2CPacket       |    S2C   |        updateSelectedSlot       |
+|          UpdateTickRateS2CPacket         |    S2C   |          updateTickRate         |
+|           VehicleMoveS2CPacket           |    S2C   |           vehicleMove           |
+|     WorldBorderCenterChangedS2CPacket    |    S2C   |     worldBorderCenterChanged    |
+|      WorldBorderInitializeS2CPacket      |    S2C   |      worldBorderInitialize      |
+|    WorldBorderInterpolateSizeS2CPacket   |    S2C   |    worldBorderInterpolateSize   |
+|      WorldBorderSizeChangedS2CPacket     |    S2C   |      worldBorderSizeChanged     |
+| WorldBorderWarningBlocksChangedS2CPacket |    S2C   | worldBorderWarningBlocksChanged |
+|  WorldBorderWarningTimeChangedS2CPacket  |    S2C   |  worldBorderWarningTimeChanged  |
+|            WorldEventS2CPacket           |    S2C   |            worldEvent           |
+|         WorldTimeUpdateS2CPacket         |    S2C   |         worldTimeUpdate         |
+
+\
+
+
+
+### Command: uncancel\_packet
+
+Removes a packet from the cancel queue if it exists in the queue, so that the next packet will no longer be canceled.
+
+|                                  |                     |
+| -------------------------------- | ------------------- |
+| **Usage**                        | **Example**         |
+| teleport \*\*\~N \*\*\~N \*\*\~N | teleport \~ \~10 \~ |
+| velocity \*\*\~N \*\*\~N \*\*\~N | velocity ^ ^ ^3     |
+
+\~N is a very special kind of decimal argument that allows: 
+
+- \~ to represent relativity position-wise
+
+- ^ to represent relativity vector-wise
+
 \
 
 
@@ -809,7 +1031,7 @@ Here are some of our working example scripts provided by the community:
 
        if holding #sword {
 
-       turn_to nearest_entity :player then {
+      	turn_to nearest_entity :player then {
 
              if attack_progress >=0.9 input attack
 
